@@ -7,7 +7,7 @@
    se entera de que alguien consultó, y vos no podés saber qué anuncio
    trajo al cliente.
 
-   Este archivo hace cuatro cosas y nada más:
+   Este archivo hace cinco cosas y nada más:
 
    1. PÍXEL de Meta, si está cargado el ID acá abajo.
    2. GUARDA de dónde vino el visitante (utm_*, fbclid, gclid) apenas
@@ -18,8 +18,11 @@
       llega el mensaje y ya sabés de qué anuncio salió. (En Siciliano
       la atribución se perdió justamente por esto: 23 reservas marcadas
       "instagram" y ninguna forma de saber cuál campaña las trajo.)
-   4. DISPARA los eventos: Contact cuando tocan el WhatsApp, y
-      ViewContent cuando abren una demo real.
+   4. ARMA los botones de COMPRAR (data-comprar): cruzan a
+      aval.ar/comprar con el rubro, el plan y la campaña puestos.
+   5. DISPARA los eventos: Contact cuando tocan el WhatsApp,
+      InitiateCheckout cuando van a comprar, y ViewContent cuando
+      abren una demo real.
 
    ⚠️ EL ÚNICO DATO QUE FALTA CARGAR ES EL PÍXEL. Se saca de
    Meta Business Suite → Administrador de eventos → el conjunto de
@@ -112,6 +115,49 @@
     a.setAttribute("rel", "noopener");
     a.addEventListener("click", function () {
       evento("Contact", { content_name: landing, content_category: rotulo() });
+    });
+  });
+
+  /* ── 3bis · EL BOTÓN DE COMPRAR ───────────────────────────────── */
+  /* 24/08/2026. Hasta hoy la ÚNICA salida de estas cinco landings era
+     el WhatsApp: el que quería comprar a las once de la noche no tenía
+     dónde. Pelá: "necesito que esos interesados puedan ingresar en
+     algún lugar y comprar... de cualquiera de los dos lados el camino
+     tiene que ser simple".
+
+     La compra vive en aval.ar (ahí están las cuentas y ahí cobra
+     Mercado Pago), así que estos botones cruzan de sitio. Tres cosas
+     viajan con la persona para que no se sienta un salto al vacío:
+       · el RUBRO, así el paso 1 ya viene contestado;
+       · el PLAN, si el botón lo trae (data-comprar="tienda:_sistema_bot");
+       · la CAMPAÑA, en ?c=, para que el WhatsApp de allá también diga
+         de qué anuncio salió. Misma idea que el rótulo de arriba.
+
+     Tocar esto es la señal más fuerte de intención que da la página:
+     se mide como InitiateCheckout, que es el evento hacia el que
+     conviene optimizar la campaña. */
+  var COMPRAR = "https://aval.ar/comprar";
+
+  [].forEach.call(document.querySelectorAll("[data-comprar]"), function (a) {
+    var v = (a.getAttribute("data-comprar") || "").split(":");
+    /* Se construye SOBRE el href que ya tiene, no encima. Dos motivos:
+       el link escrito a mano en el HTML sigue andando si este archivo no
+       carga, y —el que importa— en la home el botón se actualiza con el
+       rubro que el visitante elige arriba, y ese script corre ANTES que
+       éste. Pisando el href de cero, esa elección se perdía. */
+    var u;
+    try { u = new URL(a.getAttribute("href") || COMPRAR, location.href); }
+    catch (e) { u = new URL(COMPRAR); }
+    if (!/^https?:$/.test(u.protocol) || u.pathname.indexOf("/comprar") !== 0) {
+      u = new URL(COMPRAR);
+    }
+    u.searchParams.set("de", "respaldar");
+    if (v[0]) u.searchParams.set("rubro", v[0]);
+    if (v[1]) u.searchParams.set("plan", v[1]);
+    u.searchParams.set("c", rotulo());
+    a.setAttribute("href", u.toString());
+    a.addEventListener("click", function () {
+      evento("InitiateCheckout", { content_name: landing, content_category: rotulo() });
     });
   });
 

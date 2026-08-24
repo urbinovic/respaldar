@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Turnero online con seña · respald.ar</title>
-<meta name="description" content="Tus clientas sacan turno solas y dejan la seña, a la hora que sea. Con el reloj de tu gente, tus gastos y tu página web. $50.000 por mes, y no te sube en 12 meses.">
+<meta name="description" content="Tus clientas sacan turno solas y dejan la seña, a la hora que sea. Con el reloj de tu gente, tus gastos y tu página web. $40.000 por mes, o $60.000 con Avi. Los primeros 30 días no se cobran.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Que saquen turno solas, y que dejen la seña">
-<meta property="og:description" content="Turnero online con seña, recordatorio automático, el reloj de tu gente y tu página web. $50.000 por mes y no te sube en 12 meses.">
+<meta property="og:description" content="Turnero online con seña, recordatorio automático, el reloj de tu gente y tu página web. $40.000 por mes, o $60.000 con Avi, el asistente.">
 <meta property="og:url" content="https://respald.ar/turnos">
 <meta property="og:image" content="https://respald.ar/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,12 +25,16 @@
      LANDING · TURNOS CON SEÑA  (estética, barbería, consultorios)
      ═══════════════════════════════════════════════════════════════
      La oferta la definió Pelá el 21/08/2026: turnero con reservas y
-     seña + reloj del personal + página web + gastos, $50.000 por mes
-     con el precio CONGELADO 12 MESES y sin permanencia.
+     seña + reloj del personal + página web + gastos.
 
-     El congelado es el argumento, no el precio: con la inflación que
-     hay, "en agosto del 2027 seguís pagando lo mismo" vale mucho más
-     que los $10.000 de diferencia contra el paquete de lista.
+     ⚠️ EL PRECIO CAMBIÓ EL 24/08/2026 y con él el argumento. Era
+     $50.000 con el precio CONGELADO 12 MESES, y el congelado era la
+     razón de ser de ese número. Se cayó por algo que no se discute:
+     ese plan no existía del otro lado. El sistema cobra por
+     `planes_modulos`, donde viven dos claves —`_sistema` $40.000 y
+     `_sistema_bot` $60.000— así que el que se decidía por los $50.000
+     no tenía forma de pagarlos. Ahora la landing vende los dos planes
+     que Mercado Pago sabe cobrar, y el argumento pasó a ser Avi.
 
      ⚠️ LO QUE NO SE PROMETE ACÁ, aunque el código exista:
      · LISTA DE ESPERA. Está construida, pero vive en el módulo de
@@ -66,11 +70,11 @@
         Vos te enterás a la mañana, con la agenda ya armada.
       </p>
       <div class="acciones">
-        <a class="btn btn-wa btn-grande" data-wa href="#">Quiero el mío</a>
+        <a class="btn btn-ir btn-grande" data-comprar="estetica:_sistema_bot" href="https://aval.ar/comprar?rubro=estetica&amp;de=respaldar">Quiero el mío</a>
         <a class="btn btn-borde" href="#prueba">Ver uno andando</a>
       </div>
-      <p class="pildora">💰 <b>$50.000 por mes</b> · y no te sube en 12 meses</p>
-      <p class="hero-nota">Sin permanencia · andando esta semana</p>
+      <p class="pildora">💰 <b>$40.000 por mes</b> · con Avi, <b>$60.000</b></p>
+      <p class="hero-nota">Los primeros 30 días no se cobran · Sin permanencia</p>
     </div>
     <figure class="celu">
       <div class="celu-marco">
@@ -202,13 +206,13 @@
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Cuánto sale</p>
-      <h2>Todo junto, y el precio clavado un año</h2>
+      <h2>Todo junto, y lo empezás hoy</h2>
     </div>
 
     <div class="oferta">
-      <span class="oferta-rot">La promo de agosto</span>
-      <b class="oferta-num">$50.000<small>/mes</small></b>
-      <span class="oferta-clavo">Y en agosto de 2027 seguís pagando $50.000.</span>
+      <span class="oferta-rot">Dos planes, nada más</span>
+      <b class="oferta-num">$40.000<small>/mes</small></b>
+      <span class="oferta-clavo">Y con Avi, el asistente que contesta tu WhatsApp y tus redes: $60.000.</span>
       <ul>
         <li><b>Tu turnero online</b>, con reservas y seña por Mercado Pago</li>
         <li><b>Recordatorio automático</b> por WhatsApp la víspera</li>
@@ -218,11 +222,13 @@
         <li>Caja, cierres y los números del mes, sin armar una planilla</li>
       </ul>
       <div class="acciones">
-        <a class="btn btn-wa btn-grande" data-wa="Hola! Quiero la promo del turnero a $50.000 por mes. ¿Cómo seguimos?" href="#">Lo quiero, escribime</a>
+        <a class="btn btn-ir btn-grande" data-comprar="estetica:_sistema_bot" href="https://aval.ar/comprar?rubro=estetica&amp;plan=_sistema_bot&amp;de=respaldar">Empezar con Avi</a>
+        <a class="btn btn-borde-t" data-comprar="estetica:_sistema" href="https://aval.ar/comprar?rubro=estetica&amp;plan=_sistema&amp;de=respaldar">Solo el sistema</a>
       </div>
       <p class="oferta-pie">
-        Sin permanencia: si te querés ir, te vas. Lo que se congela es el
-        precio, no vos. Instalación y capacitación incluidas.
+        <b>Los primeros 30 días no se cobran</b> y no hay permanencia: si te
+        querés ir, te vas. Instalación y capacitación incluidas.
+        ¿Preferís que lo hablemos? <a data-wa="Hola! Vi los planes del turnero. ¿Cómo seguimos?" href="#">Escribime por WhatsApp</a>.
       </p>
     </div>
 
@@ -274,8 +280,9 @@
 <!-- La barra que no se pierde. El hallazgo más caro de la auditoría fue
      que en la home el único WhatsApp estaba en la pantalla 15,4 de 15,6. -->
 <div class="fija">
-  <span class="fija-txt">$50.000/mes, clavado un año<small>Sin permanencia</small></span>
-  <a class="btn btn-wa" data-wa href="#">Escribime</a>
+  <span class="fija-txt">Desde $40.000/mes<small>30 días sin cobrar</small></span>
+  <a class="btn btn-borde-t btn-chico fija-wa" data-wa href="#" aria-label="Escribime por WhatsApp">💬</a>
+  <a class="btn btn-ir btn-chico" data-comprar="estetica:_sistema_bot" href="https://aval.ar/comprar?rubro=estetica&amp;de=respaldar">Empezar</a>
 </div>
 
 <footer>

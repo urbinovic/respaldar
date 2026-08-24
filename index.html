@@ -1398,16 +1398,19 @@ footer b{color:#fff}
       </p>
     </div>
     <!-- 21/08/2026 · TRES ESCALONES, NO CUATRO TARJETAS.
-         Pelá sumó la promo de $50.000 y decidió que el paquete de
-         $40.000 se queda. El riesgo de eso es obvio y hay que taparlo
-         acá: con dos números en la misma pantalla, el más barato parece
-         la ganga y el visitante no entiende qué le falta. La diferencia
-         se escribe entonces en lo único que NO se puede discutir, que
-         es el precio congelado: el de $40.000 sigue la inflación como
-         cualquier abono, el de $50.000 no se mueve en 12 meses.
          La comparación con lo de afuera dejó de ser tarjeta y bajó a
          una línea: cuatro columnas no entran, y ahí abajo no compite
-         con los planes que sí queremos que se lean. -->
+         con los planes que sí queremos que se lean.
+
+         24/08/2026 · EL DEL MEDIO CAMBIÓ DE ARGUMENTO. Era la promo de
+         $50.000 con el precio congelado 12 meses. El problema no era el
+         número: era que ese plan NO EXISTÍA del otro lado. El sistema
+         cobra por `planes_modulos`, y ahí viven dos claves y nada más
+         (`_sistema` $40.000 y `_sistema_bot` $60.000). O sea que quien
+         entraba a comprar los $50.000 no tenía cómo pagarlos. Ahora el
+         escalón del medio es el que el sistema sabe cobrar, y la
+         diferencia se escribe en lo que realmente cambia el día del
+         dueño: Avi, que atiende y carga cosas por él. -->
     <div class="precios">
       <div class="pr">
         <span class="pr-rot">Paquete listo</span>
@@ -1420,20 +1423,20 @@ footer b{color:#fff}
           <li>Gastos por foto con la IA</li>
           <li>Tu página web</li>
         </ul>
-        <span class="pr-nota">Sin permanencia · el abono se actualiza como cualquier otro</span>
+        <span class="pr-nota">Los primeros 30 días no se cobran · sin permanencia</span>
       </div>
       <div class="pr destacado">
-        <span class="pr-rot">Todo adentro · la promo</span>
-        <b class="pr-num">$50.000<small>/mes</small></b>
-        <span class="pr-sub">Y en 2027 seguís pagando $50.000</span>
+        <span class="pr-rot">Todo adentro · con Avi</span>
+        <b class="pr-num">$60.000<small>/mes</small></b>
+        <span class="pr-sub">El sistema, y el asistente adentro</span>
         <ul>
           <li>Todo lo del paquete listo</li>
-          <li><b>Cobrás online</b>: turnos y reservas con seña que entra a tu cuenta</li>
-          <li><b>El precio no te sube en 12 meses</b></li>
+          <li><b>Avi te atiende el WhatsApp</b>: horarios, precios, stock y pedidos, a cualquier hora</li>
+          <li><b>Le mandás la foto y queda cargado</b>: boletas, gastos, lo que comprás</li>
+          <li>Contesta tus mensajes de Instagram y Facebook</li>
           <li>Instalación y capacitación incluidas</li>
-          <li>Sin permanencia: se congela el precio, no vos</li>
         </ul>
-        <span class="pr-nota">Primer mes bonificado si nos pasamos de la fecha</span>
+        <span class="pr-nota">Los primeros 30 días no se cobran · sin permanencia</span>
       </div>
       <div class="pr">
         <span class="pr-rot">A medida</span>
@@ -1449,9 +1452,18 @@ footer b{color:#fff}
         <span class="pr-nota">Se cotiza en la primera charla</span>
       </div>
     </div>
+    <!-- 24/08/2026: acá terminaba el precio y no había por dónde comprar.
+         La única salida de toda la página era el WhatsApp, así que el que
+         se decidía un domingo a la noche tenía que esperar. La compra vive
+         en aval.ar (ahí están las cuentas y ahí cobra Mercado Pago) y
+         campana.js le arma el link con el rubro y la campaña adentro. -->
+    <div class="acciones" style="justify-content:center;margin-top:var(--e3)">
+      <a class="btn btn-lima btn-grande" id="irComprar" data-comprar="" href="https://aval.ar/comprar?de=respaldar">Empezar ahora</a>
+      <a class="btn btn-borde-t" data-wa="Hola! Vi los planes en respald.ar y quiero que me cuentes cuál me sirve." href="#">Prefiero que me lo cuentes</a>
+    </div>
     <p class="lead mt-3">
-      Afuera, <b>un turnero suelto</b> te sale más o menos lo mismo que la
-      promo entera. Y hace una sola cosa: cada sistema con su abono, y
+      Afuera, <b>un turnero suelto</b> te sale más o menos lo mismo que el
+      plan entero. Y hace una sola cosa: cada sistema con su abono, y
       ninguno se habla con el otro. Tener uno de este nivel dejó de ser
       caro, y eso también es la IA.
     </p>
@@ -1695,6 +1707,20 @@ footer b{color:#fff}
     actualizarPliegue();
 
     botones.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.rubro===clave ? "true":"false"); });
+
+    /* El botón de comprar viaja con el rubro que eligió acá (24/08/2026).
+       Si ya se tomó el trabajo de decir que tiene una ferretería, el paso 1
+       de aval.ar/comprar no se lo puede volver a preguntar. Los nombres son
+       distintos de los dos lados porque acá son etiquetas de la página y
+       allá son los rubros REALES de la base: la traducción vive acá. */
+    var irA = { gastro:"gastronomia", ferreteria:"comercio", ropa:"tienda",
+                turnos:"estetica", transporte:"transporte" }[clave];
+    var boton = document.getElementById("irComprar");
+    if(boton && irA){
+      var u = new URL(boton.href, location.href);
+      u.searchParams.set("rubro", irA);
+      boton.href = u.toString();
+    }
   }
 
   function elegir(clave, mover){
