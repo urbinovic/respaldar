@@ -142,7 +142,7 @@
     var v = (a.getAttribute("data-comprar") || "").split(":");
     /* Se construye SOBRE el href que ya tiene, no encima. Dos motivos:
        el link escrito a mano en el HTML sigue andando si este archivo no
-       carga, y —el que importa— en la home el botón se actualiza con el
+       carga, y (el que importa) en la home el botón se actualiza con el
        rubro que el visitante elige arriba, y ese script corre ANTES que
        éste. Pisando el href de cero, esa elección se perdía. */
     var u;
