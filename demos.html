@@ -50,6 +50,19 @@ header{position:sticky;top:0;z-index:50;background:var(--tinta);border-bottom:1p
   border-radius:999px;padding:11px var(--e3);font-weight:700;font-size:15px;cursor:pointer}
 .tab.act{background:var(--lima);border-color:var(--lima);color:#1e2b06}
 
+/* ── EL PANEL POR DENTRO (24/08/2026) ──
+   Sección propia arriba de los juguetes. Fondo --papel-2 para que se lea como
+   un bloque aparte sin inventar ningún color: es el gris de la paleta. */
+.panel-demos{background:var(--papel-2);padding-block:var(--e4);border-bottom:1px solid var(--linea)}
+.eyebrow.oscuro{color:var(--lima-osc)}
+.panel-demos .panel-head p{color:var(--gris)}
+.panel-demos .tarj{display:flex;flex-direction:column}
+/* el botón se pega abajo: con textos de distinto largo, tres botones a
+   distinta altura es lo primero que se ve de una fila de tarjetas */
+.panel-demos .tarj .btn{margin-top:auto;align-self:flex-start}
+.pd-pie{max-width:var(--intro);margin:var(--e3) auto 0;text-align:center;color:var(--gris);font-size:15px}
+.pd-pie{text-align:center}
+
 main{padding-block:var(--e4)}
 .panel{display:none}
 .panel.act{display:block}
@@ -144,6 +157,70 @@ footer a{color:#e2ecf5}
         <button class="tab" data-p="comanda">🍝 Comanda</button>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     EL PANEL POR DENTRO (24/08/2026)
+     ───────────────────────────────────────────────────────────────────────
+     Pedido de Pelá: "hacé demos tal cual de los sistemas funcionando
+     mostrando datos falsos pero tal cual de las pestañas, para transporte,
+     gastro y tienda". Y después: "poné también el tema del bot y sus usos".
+
+     VA PRIMERO, ANTES DE LOS JUEGOS DE ABAJO. Los cuatro de abajo son
+     juguetes que explican UNA idea (el stock que baja, la seña que entra).
+     Esto es otra cosa: es la pantalla que el dueño va a mirar todos los
+     días, y es lo único que nunca se pudo mostrar porque pide login.
+
+     Viven en aval.ar y no acá porque ahí está el CSS del sistema de verdad:
+     así la demo no se despinta cuando se le toca la piel al panel.
+     ═══════════════════════════════════════════════════════════════════════ -->
+<section class="panel-demos">
+  <div class="wrap">
+    <div class="panel-head">
+      <!-- ⚠️ `.eyebrow` es lima y nació para el hero OSCURO: sobre este fondo
+           claro no se lee. Va la variante oscura, que es el mismo color de
+           marca con el contraste que corresponde. -->
+      <p class="eyebrow oscuro">Lo que ve el dueño</p>
+      <h2>El panel por dentro, sin cuenta y sin login</h2>
+      <p>
+        Es el sistema de verdad, con las mismas pestañas, cargado con datos
+        inventados. Entrá y tocá lo que quieras: no hay nada real adentro.
+      </p>
+    </div>
+    <div class="grid g3">
+      <div class="tarj">
+        <h3>🚚 Transporte</h3>
+        <p>
+          Los viajes, la cobranza por cliente, los adelantos, los sueldos, el
+          gasoil de cada chofer y <b>lo que deja cada camión</b>. Siete pestañas.
+        </p>
+        <p><b>Y Avi:</b> el chofer manda la foto del ticket desde la ruta y queda cargada al camión.</p>
+        <a class="btn" href="https://aval.ar/demo-transporte" target="_blank" rel="noopener" data-demo="panel-transporte">Entrar al panel →</a>
+      </div>
+      <div class="tarj">
+        <h3>🍽️ Gastronomía</h3>
+        <p>
+          El salón con tus mesas donde están de verdad, el pedido que se parte
+          solo entre cocina y barra, y <b>la caja del día</b> por medio de pago.
+        </p>
+        <p><b>Y Avi:</b> contesta el WhatsApp del local, toma la reserva y carga la boleta del proveedor por foto.</p>
+        <a class="btn" href="https://aval.ar/demo-gastro" target="_blank" rel="noopener" data-demo="panel-gastro">Entrar al panel →</a>
+      </div>
+      <div class="tarj">
+        <h3>🛍️ Tienda de ropa</h3>
+        <p>
+          El catálogo con talles y colores, el stock de cada talle, y los
+          números del mes <b>con el margen de verdad</b>, no solo lo facturado.
+        </p>
+        <p><b>Y Avi:</b> le mandás la foto de lo que comprás en el viaje y queda anotado con el costo.</p>
+        <a class="btn" href="https://aval.ar/demo-tienda" target="_blank" rel="noopener" data-demo="panel-tienda">Entrar al panel →</a>
+      </div>
+    </div>
+    <p class="pd-pie">
+      Los de abajo son otra cosa: <b>juguetes de una idea sola</b>, para tocar
+      acá mismo sin irte de la página.
+    </p>
   </div>
 </section>
 
