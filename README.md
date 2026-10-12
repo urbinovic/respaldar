@@ -47,7 +47,7 @@ link de WhatsApp y estaba en la pantalla 15,4 de 15,6.**
    dibujada y **rotulada como ejemplo**. No se pone una captura falsa
    debajo de un título que dice "esto no es una maqueta".
 2. **Un solo precio en todo el sitio.** Si cambia la promo, cambia en las
-   cinco landings y en la home. Buscar `$50.000`.
+   cinco landings y en la home. Desde el 12/10/2026 es UNO: $100.000 por mes con Avi adentro y el primer mes gratis (la clave `_sistema_bot` de `planes_modulos`). Buscar `$40.000` y `$60.000` antes de publicar.
 3. **El mensaje de WhatsApp lleva la campaña adentro**, entre paréntesis
    al final. Es la atribución que no depende de Meta: llega el mensaje y
    ya sabés de qué anuncio salió.
