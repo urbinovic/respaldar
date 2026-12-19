@@ -3,26 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Respaldar · Sistemas a medida para tu negocio</title>
-<meta name="description" content="Hacemos el sistema que tu negocio necesita. Vos atendés, el sistema carga, cuenta y controla. Presupuesto cerrado y fecha de entrega.">
-<!-- La tarjeta que se ve al compartir el link por WhatsApp: vende antes que la página -->
+<title>Seguridad · respald.ar</title>
+<meta name="description" content="Con tu permiso firmado, probamos la seguridad de tu negocio como lo haría un delincuente y te mostramos qué arreglar. Chequeo Express, Chequeo Completo y Guardia mensual.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Respaldar · Sistemas a medida para tu negocio">
-<meta property="og:description" content="La carga, la cuenta y el control los hace el sistema. Vos, a vender. Presupuesto cerrado y fecha de entrega.">
+<meta property="og:title" content="Seguridad · Lo probamos antes que ellos">
+<meta property="og:description" content="Con tu permiso firmado, intentamos entrar a tu negocio como lo haría un delincuente, y te mostramos qué arreglar.">
 <meta property="og:url" content="https://respald.ar/">
 <meta property="og:image" content="https://respald.ar/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<!-- La voz visual de la marca: los títulos van con la MISMA letra del
-     logo (Poppins: geométrica, la "a" de un solo piso, remates rectos),
-     así la página suena a la marca en lo que más se ve. El texto queda en
-     Manrope: esa letra tan circular cansa en párrafos largos, porque
-     todas las formas se parecen y el ojo pierde el renglón. Si Google
-     Fonts no responde, cae a la del sistema y la página sigue en pie. -->
-<!-- El isotipo de marca. El PNG va PRIMERO y el .svg viejo ya no se
-     referencia: dejarlo declarado hacía que el navegador prefiriera el
-     vectorial y siguiera mostrando el logo anterior. -->
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
@@ -31,23 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-/* ═══════════════════════════════════════════════════════════════
-   SISTEMA. Todo valor de espacio sale de acá; ningún número suelto.
-   COMPOSICIÓN (regla de Pelá, 13/08): la página abre con COLOR y
-   los bloques de presentación van CENTRADOS — eyebrow, título y
-   bajada al medio, ocupando el ancho. Lo alineado a la izquierda
-   vive solo DENTRO de tarjetas y listas. Nada de columna angosta
-   pegada al margen con el resto del ancho vacío.
-   Se verifica midiendo ejes izquierdos en el DOM (los centrados no
-   cuentan): dos ejes a menos de 10px son un error.
-   ═══════════════════════════════════════════════════════════════ */
 :root{
-  /* ── COLOR: cada uno significa UNA cosa y no se cruzan los roles ──
-     · tinta  = la base seria de la marca
-     · cálido = LA ACCIÓN: todo botón donde querés que toquen
-     · lima   = LA ENERGÍA: datos que saltan, acentos, medallones
-     Si el lima aparece en un botón o el cálido en un dato, la página
-     pierde el idioma y todo vuelve a parecer decorado. */
   --tinta:#0f2a4a;
   --tinta-2:#16385f;
   --calido:#ff8a3d;
@@ -61,10 +35,6 @@
   --gris-claro:#aabfd3;
   --linea:#dde5ed;
   --rojo:#c2453a;
-  /* Los fondos suaves y el texto sobre lima estaban sueltos por todo el
-     archivo (un verde acá, un rosa allá, un dorado en las estrellas) y de
-     lejos la página parecía de cinco colores. Son DERIVADOS de los tres
-     de arriba, nada nuevo: si no sale de acá, no va. */
   --lima-txt:#1e2b06;
   --lima-suave:#e7f5cf;
   --calido-suave:#ffe8d6;
@@ -76,7 +46,6 @@
   --e4:40px;
   --e5:72px;
 
-  /* caja: UN solo padding; --caja-b compensa el borde de 1px */
   --caja:24px;
   --caja-b:23px;
   --radio:16px;
@@ -84,7 +53,7 @@
   --medallon:34px;
   --gap-medallon:14px;
 
-  --intro:76ch;        /* ancho del bloque centrado de presentación */
+  --intro:76ch;
   --ancho:1120px;
 }
 
@@ -97,8 +66,6 @@ body{
 }
 .wrap{max-width:var(--ancho);margin:0 auto;padding-inline:var(--e3)}
 
-/* ── tipografía ─────────────────────────────────────────────── */
-/* los títulos llevan la letra con carácter; el texto va en Manrope */
 h1,h2,h3{margin:0 0 var(--e2);line-height:1.14;letter-spacing:-.02em;text-wrap:balance;
   font-family:'Poppins',Manrope,system-ui,sans-serif}
 h1{font-size:clamp(30px,4.6vw,50px);font-weight:800}
@@ -111,19 +78,10 @@ p:last-child{margin-bottom:0}
   color:var(--tinta-2);margin-bottom:var(--e2)
 }
 .lead{font-size:clamp(17px,1.9vw,21px);color:var(--gris)}
-
-/* bloque de presentación: SIEMPRE centrado, al medio, ancho generoso */
 .intro{max-width:var(--intro);margin:0 auto var(--e4);text-align:center}
 .intro p{text-align:center}
 .intro .acciones{justify-content:center}
 
-.mt-3{margin-top:var(--e3)}
-.mt-4{margin-top:var(--e4)}
-
-/* ── barra: oscura, atada al hero ───────────────────────────── */
-/* Header CLARO: el logo de marca lleva el nombre en azul noche, así que
-   sobre el tinta no se veía. Es además para lo que está hecho (el manual
-   de los assets manda la versión transparente a encabezados). */
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linea)}
 .barra{display:flex;align-items:center;justify-content:space-between;gap:var(--e2);height:64px}
 .marca{display:flex;align-items:center;text-decoration:none;color:var(--tinta)}
@@ -137,27 +95,21 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
   font-family:Manrope,system-ui,sans-serif
 }
 .btn:hover{transform:translateY(-2px)}
-/* el botón de acción es CÁLIDO (se mantiene el nombre .btn-lima para no
-   tocar 14 llamadas; lo que cambió es qué color significa "tocá acá") */
 .btn-lima{background:var(--calido);border-color:var(--calido);color:#fff}
 .btn-borde{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .btn-borde-t{background:transparent;color:var(--tinta);border-color:var(--tinta)}
 .btn-chico{padding:9px var(--e2);font-size:14px}
 .barra-der{display:flex;gap:var(--e2);align-items:center}
 .lnk{color:var(--tinta);font-weight:700;font-size:14.5px;text-decoration:none}
-.lnk:hover{color:var(--calido-osc)}
+.lnk:hover,.lnk[aria-current="page"]{color:var(--calido-osc)}
 .acciones{display:flex;flex-wrap:wrap;gap:var(--e2);margin-top:var(--e3);align-items:center}
 
-/* ── franjas ────────────────────────────────────────────────── */
 section{padding-block:var(--e5)}
 .clara{background:var(--papel-2)}
 .oscura{background:linear-gradient(180deg,var(--tinta) 0%,var(--tinta-2) 100%);color:#fff}
 .oscura .eyebrow{color:var(--lima)}
 .oscura .lead{color:var(--gris-claro)}
 
-/* hero: la portada tiene COLOR y una pantalla al lado del texto.
-   Con imagen al costado el texto va a la IZQUIERDA de su columna (dos
-   columnas centradas entre sí); en el celu se apila y vuelve al centro. */
 .hero{background:linear-gradient(180deg,var(--tinta) 0%,var(--tinta-2) 78%,#1c4471 100%);color:#fff;padding-block:calc(var(--e5) + var(--e3))}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--e4);align-items:center}
 .hero-txt{text-align:left}
@@ -165,19 +117,86 @@ section{padding-block:var(--e5)}
 .hero .lead{color:var(--gris-claro)}
 .hero em{font-style:normal;color:var(--lima)}
 .hero-nota{font-size:14.5px;color:var(--gris-claro);margin-top:var(--e2)}
-/* la píldora del precio, en la primera pantalla */
-.pildora-precio{display:inline-flex;align-items:center;gap:9px;background:rgba(200,238,61,.14);
-  border:1px solid var(--lima-osc);color:var(--lima);border-radius:999px;
-  padding:9px 18px;font-size:14.5px;font-weight:800;margin-top:var(--e3);text-align:left}
-.pildora-precio b{color:#fff}
+.hero .acciones.apilado .btn{min-width:230px}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-txt{text-align:center}
+  .hero-txt p{text-align:center}
+  .hero-txt .acciones{justify-content:center}
+}
+@media(max-width:560px){
+  .acciones.apilado{flex-direction:column;align-items:stretch;max-width:340px;margin-inline:auto}
+  .acciones.apilado .btn{width:100%;min-width:0}
+}
 
-/* ── EL WHATSAPP QUE NO SE PIERDE ───────────────────────────────
-   Auditoría del 21/08/2026, medido en producción a 375px: había UN
-   solo link de WhatsApp en toda la página y estaba en la pantalla
-   15,4 de 15,6. El camino más corto para hablar con Pelá quedaba
-   detrás del 99% del scroll. Ahora flota, siempre.
-   Va abajo a la derecha y con z-index por debajo de nada: no tapa
-   el chat del cierre porque ese vive en el ancho de la columna. */
+.grid{display:grid;gap:var(--e2)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+.tarj{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
+.tarj p{color:var(--gris);font-size:15.5px}
+.tarj p b{color:var(--tinta)}
+.tarj > b{display:block;font-size:16.5px;line-height:1.35;margin-bottom:6px}
+
+.item{display:flex;gap:var(--gap-medallon);align-items:flex-start;text-align:left}
+.medallon{
+  flex:0 0 var(--medallon);width:var(--medallon);height:var(--medallon);border-radius:50%;
+  display:grid;place-items:center;background:var(--lima);color:var(--lima-txt);font-weight:800;font-size:15px
+}
+.item b{display:block;font-size:16px;line-height:1.35}
+.item p{font-size:15px;color:var(--gris);margin:2px 0 0;text-align:justify}
+
+.linea-t{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e2);margin-top:var(--e3);position:relative}
+@media(max-width:640px){.linea-t{grid-template-columns:1fr}}
+.hito{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:center}
+.hito .cuando{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--lima-osc);margin-bottom:10px}
+.hito .punto{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;
+  background:var(--papel-2);font-size:24px}
+.hito b{display:block;font-size:16.5px}
+.hito small{color:var(--gris);font-size:13px}
+
+.informe{
+  background:#fff;color:var(--tinta);border:1px solid var(--linea);border-radius:var(--radio);
+  padding:var(--caja);box-shadow:0 18px 40px rgba(10,28,48,.28);text-align:left
+}
+.informe-cab{display:flex;justify-content:space-between;align-items:baseline;gap:var(--e2);
+  padding-bottom:12px;border-bottom:1px solid var(--linea);margin-bottom:var(--e2)}
+.informe-cab span{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+.informe-cab b{font-size:14px;color:var(--tinta)}
+.semaforo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:var(--e2)}
+.sema{background:var(--papel-2);border-top:4px solid var(--linea);border-radius:10px;padding:10px 8px;text-align:center}
+.sema.rojo{border-top-color:var(--rojo)}
+.sema.naranja{border-top-color:var(--calido)}
+.sema.amarillo{border-top-color:var(--lima)}
+.sema b{display:block;font-family:'Poppins',Manrope,sans-serif;font-size:24px;line-height:1;color:var(--tinta)}
+.sema span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--gris);margin-top:4px}
+.hallazgos{list-style:none;padding:0;margin:0 0 var(--e2);display:grid;gap:8px}
+.hallazgos li{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;line-height:1.35}
+.hallazgos b{display:block;color:var(--tinta);font-size:13.5px}
+.hallazgos small{display:block;color:var(--gris);font-size:12.5px;margin-top:1px}
+.dot{flex:0 0 10px;width:10px;height:10px;border-radius:50%;margin-top:4px;background:var(--linea)}
+.dot.rojo{background:var(--rojo)}
+.dot.naranja{background:var(--calido)}
+.dot.amarillo{background:var(--lima)}
+.ojo{background:var(--rojo-suave);border-radius:10px;padding:11px 13px;font-size:13.5px;color:var(--tinta);text-align:left}
+.ojo b{color:var(--rojo)}
+
+.paquete .paq-ico{display:block;font-size:32px;line-height:1;margin-bottom:10px}
+.paq-rot{display:block;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lima-osc);margin-bottom:5px}
+.paquete h3{font-size:18px;margin-bottom:var(--e2)}
+.lista-check{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.lista-check li{font-size:14.5px;padding-left:22px;position:relative;color:var(--gris)}
+.lista-check li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
+.nota-medida{text-align:center;color:var(--gris);font-size:14.5px;margin-top:var(--e3)}
+
+.pasos4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.pasos4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pasos4{grid-template-columns:1fr}}
+
+.confianza .tarj{min-height:100%}
+
 .wa-flota{position:fixed;right:18px;bottom:18px;z-index:80;
   display:inline-flex;align-items:center;gap:10px;
   background:var(--calido);color:#fff;text-decoration:none;font-weight:800;font-size:15px;
@@ -189,1716 +208,177 @@ section{padding-block:var(--e5)}
   .wa-flota{right:14px;bottom:14px;padding:14px;font-size:0;gap:0}
   .wa-flota i{font-size:23px}
 }
-@media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr}
-  .hero-txt{text-align:center}
-  .hero-txt p{text-align:center}
-  .hero-txt .acciones{justify-content:center}
-}
-
-/* ── grillas ────────────────────────────────────────────────── */
-.grid{display:grid;gap:var(--e2)}
-.g2{grid-template-columns:repeat(2,1fr)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.g4{grid-template-columns:repeat(4,1fr)}
-@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
-/* seis tarjetas cortas apiladas de a una se comen una pantalla entera
-   para decir seis frases de cinco palabras: en celular van de a dos */
-@media(max-width:900px){
-  .g3.compacto{grid-template-columns:repeat(2,1fr);gap:10px}
-  .g3.compacto .tarj{padding:14px 10px}
-  .g3.compacto .rub-ico{font-size:26px}
-  .g3.compacto b{font-size:14.5px}
-  .g3.compacto p{font-size:13px}
-}
-
-/* ── cajas: todas con el mismo padding compensado ───────────── */
-.tarj{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
-.clara .tarj{background:#fff}
-.oscura .tarj{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
-.tarj p{color:var(--gris);font-size:15.5px}
-.oscura .tarj p{color:var(--gris-claro)}
-.tarj p b{color:var(--tinta)}
-.oscura .tarj p b{color:#fff}
-
-/* ── ítem con medallón ──────────────────────────────────────── */
-.item{display:flex;gap:var(--gap-medallon);align-items:flex-start;text-align:left}
-.medallon{
-  flex:0 0 var(--medallon);width:var(--medallon);height:var(--medallon);border-radius:50%;
-  display:grid;place-items:center;background:var(--lima);color:var(--lima-txt);font-weight:800;font-size:15px
-}
-.medallon svg{width:16px;height:16px}
-.item b{display:block;font-size:16px;line-height:1.35}
-.item p{font-size:15px;color:var(--gris);margin:2px 0 0;text-align:justify}
-
-ul.lista{list-style:none;padding:0;margin:0;display:grid;gap:var(--e1)}
-ul.lista li{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b)}
-
-/* 🔴 REGLA ANTI "BLANCO SOBRE BLANCO": toda caja de fondo CLARO declara su
-   color de texto. Dentro de una franja .oscura el texto hereda #fff y los
-   títulos desaparecen sobre la tarjeta blanca. Ya pasó tres veces: los
-   números del tablero, la burbuja del chat y los pasos de la pata de reputación. */
-ul.lista li,ul.lista li b,.mod,.mod b,.hito,.hito b,.perfil,.perfil b,
-.kpi,.kpi b,.screen,.wa,.snap,.burb{color:var(--tinta)}
-
-/* ── chat ───────────────────────────────────────────────────── */
-.wa{background:#e7ecf2;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
-.wa-top{display:flex;gap:var(--gap-medallon);align-items:center;margin-bottom:var(--e2)}
-.wa-top b{display:block;font-size:15px;line-height:1.3}
-.wa-top span{display:block;font-size:12px;color:var(--gris);line-height:1.2}
-/* ancho fijo y padding del sistema: cada burbuja con su medida inventa ejes.
-   La burbuja NO tiene borde, así que usa --caja (la compensada es solo para
-   cajas con borde): 24+1+23+24 = 72, la misma columna que el resto */
-/* color EXPLÍCITO: el chat vivo está dentro de .oscura (color:#fff) y sin esto
-   la burbuja blanca escribía blanco sobre blanco — se veía solo el emoji */
-.burb{width:86%;padding:var(--caja);border-radius:14px;font-size:14.5px;margin-bottom:var(--e1);
-      box-shadow:0 1px 1px rgba(0,0,0,.06);color:var(--tinta)}
-@media(max-width:900px){.burb{width:100%}}
-.burb p{text-align:left;font-size:14.5px}
-.mia{background:var(--lima-suave);margin-left:auto;border-bottom-right-radius:4px}
-.suya{background:#fff;border-bottom-left-radius:4px}
-.suya small{color:var(--gris)}
-.foto-boleta{background:linear-gradient(160deg,#c9d4e0,#eef2f6);border-radius:10px;height:96px;
-             display:grid;place-items:center;color:#6d7f92;font-size:13px;margin-bottom:var(--e1)}
-
-/* ── números ────────────────────────────────────────────────── */
-.kpi{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
-.kpi span{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
-/* tarjeta blanca dentro de .oscura: sin color explícito el número hereda blanco */
-.kpi b{display:block;font-size:clamp(23px,2.8vw,30px);font-weight:800;margin-top:6px;letter-spacing:-.02em;color:var(--tinta)}
-.kpi.verde b{color:var(--lima-osc)}
-.kpi.roja b{color:var(--rojo)}
-
-/* ── casos ──────────────────────────────────────────────────── */
-.caso .rubro{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lima-osc);margin-bottom:var(--e1)}
-
-/* ── mini capturas (el sistema hablando, en chiquito) ─────────
-   Paddings del SISTEMA, nada inventado: la caja usa --e2 y las burbujas
-   10/--e2, así el texto de adentro cae en ejes propios a más de 10px de
-   los del resto de la tarjeta. Burbujas por ancho fijo + margen auto
-   (como el chat grande), nunca por porcentaje suelto. */
-.snap{background:#e7ecf2;border:1px solid var(--linea);border-radius:12px;padding:var(--caja-b);margin-top:var(--e2)}
-.snap .b{border-radius:10px;padding:10px var(--caja);font-size:13.5px;line-height:1.45;margin-bottom:6px;
-  box-shadow:0 1px 1px rgba(0,0,0,.05);color:var(--tinta);text-align:left;width:88%}
-.snap .b:last-child{margin-bottom:0}
-.snap .b.v{background:var(--lima-suave);margin-left:auto;border-bottom-right-radius:3px}
-.snap .b.w{background:#fff;margin-right:auto;border-bottom-left-radius:3px}
-.snap .b small{color:var(--gris)}
-.snap.mail{background:#fff}
-.snap.mail .de{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);
-  border-bottom:1px solid var(--linea);padding-bottom:8px;margin-bottom:4px;text-align:left}
-.snap.mail .ml{font-size:13.5px;color:var(--tinta);padding:6px 0;border-bottom:1px dashed var(--linea);text-align:left}
-.snap.mail .ml:last-child{border-bottom:0}
-.joya > p{font-size:15px}
-
-/* ── precios: tres columnas, el a medida destacado ─────────── */
-.precios{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e2);margin-top:var(--e3);align-items:stretch}
-@media(max-width:900px){.precios{grid-template-columns:1fr}}
-.pr{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);
-  text-align:left;display:flex;flex-direction:column;color:var(--tinta)}
-.pr-rot{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
-.pr-num{display:block;font-size:clamp(26px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;margin:6px 0 2px}
-.pr-num small{font-size:15px;font-weight:600;color:var(--gris)}
-.pr-num.afuera{color:var(--gris)}
-.pr-sub{font-size:14px;color:var(--gris);margin-bottom:var(--e2)}
-.pr ul{list-style:none;padding:0;margin:0 0 var(--e2);display:grid;gap:7px}
-.pr li{font-size:14.5px;padding-left:22px;position:relative}
-.pr li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
-.pr p{font-size:14.5px;color:var(--gris)}
-.pr-nota{margin-top:auto;font-size:13px;color:var(--gris);border-top:1px dashed var(--linea);padding-top:12px}
-/* el plan recomendado va en tinta con el borde cálido: el lima acá competía
-   con los botones y dos verdes distintos peleaban en la misma pantalla */
-/* borde de 2px: el padding se compensa 1px más para que el interior caiga en
-   el MISMO eje que las tarjetas de borde fino (regla del borde que corre) */
-.pr.destacado{background:var(--tinta);border:2px solid var(--calido);color:#fff;padding:calc(var(--caja-b) - 1px)}
-.pr.destacado .pr-num{color:#fff}
-.pr.destacado .pr-rot{color:var(--calido)}
-.pr.destacado .pr-sub,.pr.destacado .pr-nota,.pr.destacado .pr-num small{color:var(--gris-claro)}
-.pr.destacado li{color:#fff}
-.pr.destacado li::before{color:var(--lima)}
-.pr.destacado .pr-nota{border-top-color:rgba(255,255,255,.22)}
-.pr.comparar{background:var(--papel-2)}
-
-/* ── la firma: quién hace el trabajo ────────────────────────── */
-.firma{display:flex;gap:var(--e4);align-items:center;max-width:900px;margin:0 auto}
-@media(max-width:760px){.firma{flex-direction:column;gap:var(--e3);text-align:center}
-  .firma-txt p{text-align:center}}
-.firma-foto{flex:0 0 156px;width:156px;height:156px;border-radius:50%;background:var(--lima);
-  color:var(--lima-txt);display:grid;place-items:center;font-size:50px;font-weight:800;letter-spacing:-.02em;
-  overflow:hidden;position:relative}
-/* la foto tapa las iniciales cuando existe. El archivo ya viene recortado en
-   cuadrado sobre la cara (440x440), así que acá va centrada y nada más. */
-.firma-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-.firma-foto em{font-style:normal}
-.firma-txt{text-align:left}
-.firma-txt h2{margin-bottom:10px}
-.firma-txt p{text-align:left}
-
-/* ── módulos: estampitas en vez de párrafos ─────────────────── */
-.modulos{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--e1);margin-top:var(--e3)}
-@media(max-width:900px){.modulos{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:520px){.modulos{grid-template-columns:repeat(2,1fr)}}
-.mod{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--e2) 6px;
-  text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
-.mod i{font-style:normal;font-size:26px;line-height:1}
-.mod b{font-size:12.5px;line-height:1.25;color:var(--tinta)}
-
-/* ── línea de tiempo: el "cómo trabajamos" con plazos ───────── */
-.linea-t{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e2);margin-top:var(--e3);position:relative}
-@media(max-width:640px){.linea-t{grid-template-columns:1fr}}
-.hito{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:center}
-.hito .cuando{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--lima-osc);margin-bottom:10px}
-.hito .punto{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;
-  background:var(--papel-2);font-size:24px}
-.hito b{display:block;font-size:16.5px}
-.hito small{color:var(--gris);font-size:13px}
-
-/* ── el día del negocio ─────────────────────────────────────────
-   Un relato, no una lista de funciones. Se lee de arriba a abajo
-   como un martes real. El COLOR DEL PUNTO es el argumento: naranja
-   = lo hizo el sistema, tinta = lo hiciste vos. De un vistazo se
-   ve cuántos naranjas hay. */
-/* ── el selector de rubro ───────────────────────────────────────
-   El que entra elige a qué se dedica y el día se reescribe en SU
-   vocabulario. Además queda en la URL (?rubro=ferreteria), así el
-   vendedor manda un link que ya le habla al cliente. */
-.rubros-tit{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--gris);margin-top:var(--e4);margin-bottom:12px}
-.rubros{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
-/* el que no se ve en la lista se cae del embudo, y son la mayoría */
-.rubros-otro{font-size:13.5px;color:var(--gris);margin-bottom:0}
-/* ⚠️ SIEMPRE anidado en .rubros: `.caso .rubro` ya existe (el rubro del
-   cliente en la sección de casos) y un `.rubro` suelto le pinta borde y
-   fondo a esos textos */
-.rubros .rubro{background:#fff;border:2px solid var(--linea);color:var(--tinta);border-radius:999px;
-  padding:10px 18px;font-weight:800;font-size:14.5px;cursor:pointer;font-family:inherit;
-  line-height:1.2;transition:border-color .15s ease,background .15s ease,color .15s ease}
-.rubros .rubro:hover{border-color:var(--calido)}
-.rubros .rubro[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
-/* el cambio se avisa con un parpadeo corto: sin eso, en celular no se
-   nota que media pantalla se reescribió */
-.dia.cambiando .mom,.dia.cambiando .cuenta{opacity:.25;transition:opacity .12s ease}
-.dia .mom,.dia .cuenta{transition:opacity .25s ease}
-
-.dia-ref{display:flex;gap:var(--e3);justify-content:center;flex-wrap:wrap;margin-top:var(--e3)}
-.dia-ref .ref{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:700;color:var(--gris)}
-.dia-ref .ref::before{content:"";width:13px;height:13px;border-radius:50%;flex:0 0 auto}
-.dia-ref .vos::before{background:var(--tinta)}
-.dia-ref .solo::before{background:var(--calido)}
-.dia-ref .cliente::before{background:var(--lima-osc)}
-
-.dia{max-width:720px;margin:0 auto}
-/* La guía vertical la dibuja CADA momento, de su punto al de abajo, y el
-   último no la dibuja. Con una sola línea de punta a punta había que
-   adivinar dónde termina, y se metía adentro del cuadro del cierre. */
-.mom{display:grid;grid-template-columns:64px 1fr;gap:var(--e3);align-items:start;
-  padding-bottom:var(--e3);position:relative}
-.mom::before{content:"";position:absolute;left:67px;top:4px;width:12px;height:12px;border-radius:50%;
-  border:3px solid var(--papel-2);box-sizing:content-box;z-index:1}
-.mom::after{content:"";position:absolute;left:75px;top:22px;bottom:0;width:2px;background:var(--linea)}
-.mom:last-of-type::after{content:none}
-.mom.vos::before{background:var(--tinta)}
-.mom.solo::before{background:var(--calido)}
-/* el tercero es el que más vende: lo hizo el CLIENTE y a vos no te costó
-   nada (el QR de la mesa, la compra online, el turno) */
-.mom.cliente::before{background:var(--lima-osc)}
-.mom .hora{font-size:13px;font-weight:800;color:var(--tinta);letter-spacing:-.01em;padding-top:1px;
-  text-align:right;white-space:nowrap}
-.mom b{display:block;font-size:17px;color:var(--tinta);margin-bottom:5px;line-height:1.3}
-.mom p{font-size:15px;color:var(--gris);margin:0}
-.mom p b{display:inline;font-size:inherit;color:var(--tinta)}
-/* el cierre cuelga de la misma columna de texto que los momentos */
-.dia-fin{display:grid;grid-template-columns:64px 1fr;gap:var(--e3);margin-top:var(--e1)}
-.dia-fin .cuenta{grid-column:2;background:var(--tinta);color:#fff;border-radius:var(--radio);
-  padding:var(--caja);text-align:left}
-.dia-fin .cuenta b{display:block;font-family:'Poppins',Manrope,system-ui,sans-serif;
-  font-size:clamp(19px,2.4vw,24px);line-height:1.25;margin-bottom:6px}
-.dia-fin .cuenta span{font-size:15px;color:var(--gris-claro)}
-/* En celular el punto entero (12px + 3 de borde a cada lado = 18) no
-   entraba en un gap de 16 y le comía la primera letra al título. Acá el
-   punto se achica y el pasillo se ensancha: 40 + 20 deja el texto en 60
-   y el punto termina en 57. */
-@media(max-width:640px){
-  .mom,.dia-fin{grid-template-columns:40px 1fr;gap:20px}
-  .mom::before{left:43px;top:4px;width:10px;height:10px;border-width:2px}
-  .mom::after{left:49px;top:18px}
-  .mom .hora{font-size:12px}
-  .dia-fin .cuenta{grid-column:1/-1}
-}
-
-/* ── EL DÍA EMPIEZA PLEGADO ─────────────────────────────────────
-   Pelá, 20/08/2026: "es muy larga la página, el que llega se pierde".
-   Medido con medir-largo.ps1, esta sección sola se comía 4 pantallas
-   de las 15,4: el 26% de la página, y estaba ANTES de cualquier
-   prueba. No se corta el texto (el día completo es el argumento):
-   se cobra solo lo que el visitante quiere leer. Los cinco primeros
-   momentos ya muestran el mecanismo; el resto se abre con un botón.
-   El botón vive AFUERA de .dia a propósito: pintar() reescribe el
-   innerHTML del contenedor cada vez que se cambia de rubro y se lo
-   llevaría puesto. */
-.dia.plegado{position:relative}
-.dia.plegado > .mom:nth-child(n+5),
-.dia.plegado > .dia-fin{display:none}
-.dia.plegado::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;
-  pointer-events:none;background:linear-gradient(to bottom,rgba(238,242,247,0),var(--papel-2))}
-.dia-mas{text-align:center;margin-top:var(--e2)}
-.dia-mas small{display:block;color:var(--gris);font-size:13.5px;margin-top:9px}
-
-/* ── la comparación ─────────────────────────────────────────────
-   Tres columnas en compu; en celular cada fila se apila y las
-   etiquetas ocultas ("Hoy" / "Con nosotros") aparecen, porque sin
-   cabecera no se entiende qué columna es cuál. */
-.vs{display:grid;gap:12px;margin-top:var(--e3)}
-.vs-cab,.vs-f{display:grid;grid-template-columns:1.05fr 1fr 1.15fr;gap:var(--e2);align-items:center}
-.vs-cab{padding:0 var(--caja-b) 4px}
-.vs-cab span{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gris-claro)}
-.vs-cab .destaca{color:var(--lima)}
-.vs-f{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
-  border-radius:var(--radio);padding:var(--caja-b)}
-.vs-f>b{font-size:16px;color:#fff;line-height:1.3}
-.vs-f .hoy{font-size:14.5px;color:var(--gris-claro)}
-.vs-f .nos{font-size:14.5px;color:#fff;font-weight:600}
-.vs-f i{display:none}
-@media(max-width:900px){
-  .vs-cab{display:none}
-  .vs-f{grid-template-columns:1fr;gap:12px}
-  .vs-f i{display:block;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.12em;
-    text-transform:uppercase;margin-bottom:3px;color:var(--gris-claro)}
-  .vs-f .nos i{color:var(--lima)}
-}
-
-/* ── perfil del trabajador: la reputación se VE ─────────────── */
-.perfil{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
-.perfil-top{display:flex;align-items:center;gap:var(--gap-medallon);padding-bottom:12px;border-bottom:1px solid var(--linea)}
-.perfil-av{width:var(--medallon);height:var(--medallon);border-radius:50%;background:var(--lima);color:var(--lima-txt);
-  display:grid;place-items:center;font-weight:800;flex:0 0 var(--medallon)}
-.perfil-top b{display:block;font-size:16px;color:var(--tinta)}
-.perfil-top small{color:var(--gris);font-size:12.5px}
-.perfil-est{margin-left:auto;color:var(--calido);font-size:15px;letter-spacing:1px}
-.perfil-fila{display:flex;justify-content:space-between;align-items:center;gap:var(--e2);
-  padding:11px 0;border-bottom:1px dashed var(--linea);font-size:14px;color:var(--gris)}
-.perfil-fila:last-child{border-bottom:0;padding-bottom:0}
-.perfil-fila b{color:var(--tinta)}
-.perfil-fila b.ok{color:var(--lima-osc)}
-
-/* ── tira de logos (los que ya delegaron) ───────────────────── */
-/* logos REALES de los clientes (bajados de su ficha). Vienen con fondo
-   oscuro propio, así que se montan como tarjetas cuadradas: sobre la franja
-   clara quedan como sellos, no como manchas. */
-.logos-tit{margin:var(--e4) 0 0;text-align:center;font-size:12.5px;font-weight:800;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
-/* rótulo de fila adentro de una franja oscura: separa "lo que ve tu
-   cliente" de "lo que ves vos" sin gastar otro encabezado de sección */
-.fila-tit{margin:var(--e4) 0 var(--e2);text-align:center;font-size:12.5px;font-weight:800;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--lima)}
-.fila-tit:first-of-type{margin-top:0}
-/* el lima sobre el papel claro no se lee: en franja clara va gris */
-.clara .fila-tit,section:not(.oscura):not(.hero) .fila-tit{color:var(--gris)}
-.clara .pie-cta,section:not(.oscura):not(.hero) .pie-cta{color:var(--gris)}
-
-/* ── LOS NÚMEROS QUE YA HIZO ──────────────────────────────────
-   Prueba de RESULTADO, no de existencia: todo lo demás muestra que la
-   pantalla existe, esto muestra lo que produjo. Se cuentan de la base
-   y llevan la fecha al lado; no se estiman nunca. */
-.numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e2)}
-.num{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);
-  padding:var(--e2) 12px;text-align:center;display:flex;flex-direction:column;gap:5px}
-.num b{font-family:'Poppins',Manrope,system-ui,sans-serif;font-weight:800;
-  font-size:clamp(26px,3.4vw,34px);color:var(--tinta);line-height:1}
-.num small{font-size:12.5px;color:var(--gris);line-height:1.3}
-@media(max-width:700px){.numeros{grid-template-columns:repeat(2,1fr);gap:10px}
-  .num{padding:14px 8px}
-  .num small{font-size:11.5px}}
-.logos{display:flex;flex-wrap:wrap;gap:var(--e2);justify-content:center;align-items:stretch;margin-top:var(--e2);text-align:center}
-.lg{width:132px;height:132px;border-radius:var(--radio);overflow:hidden;background:var(--papel-2);
-  display:grid;place-items:center;box-shadow:0 6px 18px rgba(15,42,74,.10)}
-.lg img{width:100%;height:100%;object-fit:cover;display:block}
-.lg-txt{color:#fff;font-size:19px;font-weight:800;letter-spacing:.22em;line-height:1.1;
-  background:linear-gradient(150deg,#1d3550,#2c4c6d);flex-direction:column}
-.lg-txt small{display:block;font-size:10px;letter-spacing:.3em;color:var(--gris-claro);margin-top:5px;font-weight:600}
-
-/* ── celulares con CAPTURAS REALES de producción ──────────────
-   Las imágenes salen de sacarle una foto al sistema andando (Edge
-   headless sobre aval.ar). El marco es CSS; la pantalla es real. */
-.celus{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e3);align-items:stretch}
-/* columna flex: con la fila de links en margin-top:auto los tres quedan a la
-   MISMA altura aunque una descripción ocupe una línea y otra dos */
-.celu{margin:0;text-align:center;display:flex;flex-direction:column;height:100%}
-.celu-info{display:flex;flex-direction:column;flex:1}
-.celu-marco{background:#0a1c30;border-radius:26px;padding:9px 7px;box-shadow:0 12px 30px rgba(0,0,0,.28);position:relative}
-.celu-marco::before{content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);
-  width:32%;height:5px;border-radius:99px;background:rgba(255,255,255,.28)}
-.celu-marco img{display:block;width:100%;border-radius:19px;background:#fff}
-.celu figcaption{color:var(--gris-claro);font-size:13.5px;margin:12px 0}
-.celu figcaption b{display:block;color:#fff;font-size:16.5px;margin-bottom:2px}
-/* ── los LINKS de cada negocio ────────────────────────────────
-   Uno por pantalla pública que tiene ese cliente andando. Son la
-   sección entera: la píldora tiene que leerse como algo que se toca,
-   no como texto. La flecha ↗ avisa que abre afuera. */
-.celu-links{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:auto}
-.celu-links a{display:inline-flex;align-items:center;gap:5px;text-decoration:none;
-  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;
-  border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700;
-  transition:background .15s,color .15s,border-color .15s}
-.celu-links a::after{content:"↗";font-size:11px;opacity:.65}
-.celu-links a:hover,.celu-links a:focus-visible{background:var(--lima);color:var(--lima-txt);border-color:var(--lima)}
-.celu-links a:hover::after,.celu-links a:focus-visible::after{opacity:1}
-/* el remate de una franja oscura: una línea y el botón, en el mismo
-   renglón. Reemplaza a los bloques de cierre con lead + dos botones,
-   que costaban media pantalla cada uno para repetir la misma llamada. */
-.pie-cta{margin:var(--e3) 0 0;text-align:center;color:var(--gris-claro);font-size:15px;
-  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center}
-/* ── en el celular, cada negocio se acuesta ───────────────────
-   Tres capturas apiladas a lo ancho se comían tres pantallas de scroll
-   para mostrar tres fotos. Acostadas (foto chica a la izquierda, nombre
-   y links a la derecha) se ven igual y la sección mide un tercio. */
-@media(max-width:660px){
-  .celus{grid-template-columns:1fr;gap:16px}
-  .celu{flex-direction:row;align-items:flex-start;gap:14px;text-align:left}
-  .celu-marco{flex:0 0 34%;max-width:124px;border-radius:18px;padding:6px 5px;box-shadow:0 8px 18px rgba(0,0,0,.28)}
-  .celu-marco::before{height:4px;top:3px}
-  .celu-marco img{border-radius:13px}
-  .celu figcaption{margin-top:0;font-size:13px}
-  .celu-links{justify-content:flex-start;gap:6px}
-  .celu-links a{padding:6px 11px;font-size:12.5px}
-  .pie-cta{gap:12px}
-}
-
-/* ── TU SISTEMA EN VIVO ──────────────────────────────────────
-   La maqueta que genera la IA con el negocio del visitante. Las
-   pantallas usan el mismo marco de celular que las demos reales:
-   lo que cambia es que el contenido se pinta con SUS datos. */
-/* mismo ancho que el chat del cierre (.chatwrap): así los dos campos de
-   texto de la página arrancan en el MISMO eje y no inventan uno cada uno */
-.mq-form{display:flex;gap:var(--e1);max-width:672px;margin:var(--e3) auto 0;flex-wrap:wrap;justify-content:center}
-.mq-form input{flex:1;min-width:260px;border:2px solid var(--linea);border-radius:999px;
-  padding:14px 22px;font-size:15.5px;color:var(--tinta);font-family:inherit;background:#fff}
-.mq-form input:focus{outline:none;border-color:var(--calido)}
-.mq-form button{white-space:nowrap;cursor:pointer;font-family:inherit}
-.mq-ideas{font-size:13.5px;color:var(--gris);margin-top:var(--e2);text-align:center}
-.mq-idea{background:none;border:0;color:var(--calido-osc);font-size:13.5px;cursor:pointer;
-  text-decoration:underline;font-family:inherit;padding:2px 4px}
-
-.mq-cargando{display:none;max-width:420px;margin:var(--e4) auto 0}
-.mq-cargando.on{display:block}
-.mq-pasos{display:grid;gap:10px}
-.mq-paso{font-size:15px;color:var(--gris-claro);padding-left:30px;position:relative;transition:color .3s}
-.mq-paso::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;
-  border:2px solid var(--linea);transition:all .3s}
-.mq-paso.hecho{color:var(--tinta)}
-.mq-paso.hecho::before{background:var(--calido);border-color:var(--calido)}
-.mq-paso.yendo{color:var(--tinta);font-weight:700}
-.mq-paso.yendo::before{border-color:var(--calido);border-right-color:transparent;animation:gira .7s linear infinite}
-@keyframes gira{to{transform:rotate(360deg)}}
-
-.mq-listo{display:none}
-.mq-listo.on{display:block;animation:aparece .5s ease}
-@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.mq-titulo{text-align:center;font-family:'Poppins',Manrope,sans-serif;font-weight:800;
-  font-size:clamp(21px,2.6vw,29px);letter-spacing:-.02em;margin-bottom:var(--e3)}
-.mq-titulo em{font-style:normal;color:var(--calido-osc)}
-.mq-celus{grid-template-columns:repeat(3,1fr)}
-@media(max-width:900px){.mq-celus{grid-template-columns:1fr}}
-.mq-pant{background:#0a1c30}
-.mqp{background:#fff;border-radius:19px;overflow:hidden;min-height:330px;color:var(--tinta);
-  display:flex;flex-direction:column}
-.mqp-top{background:var(--tinta);color:#fff;padding:13px 15px}
-.mqp-top b{display:block;font-family:'Poppins',Manrope,sans-serif;font-size:15px;line-height:1.2}
-.mqp-top span{display:block;font-size:11px;color:var(--gris-claro);margin-top:2px}
-.mqp-cuerpo{padding:12px 13px;display:grid;gap:7px;align-content:start;flex:1}
-.mqp-item{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
-  background:var(--papel-2);border-radius:9px;padding:9px 11px;text-align:left}
-.mqp-item b{font-size:12.5px;line-height:1.25;font-weight:700}
-.mqp-item small{display:block;color:var(--gris);font-size:10.5px;font-weight:400;margin-top:1px}
-.mqp-item i{font-style:normal;font-weight:800;font-size:13px;white-space:nowrap}
-.mqp-kpis{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.mqp-kpi{background:var(--papel-2);border-radius:9px;padding:11px 10px;text-align:left}
-.mqp-kpi small{display:block;font-size:9px;font-weight:800;letter-spacing:.07em;color:var(--gris)}
-.mqp-kpi b{display:block;font-size:16px;letter-spacing:-.02em;margin-top:3px}
-.mqp-kpi.verde b{color:var(--lima-osc)}
-.mqp-kpi.roja b{color:var(--rojo)}
-.mqp-chat{background:#e7ecf2;flex:1;padding:13px;display:flex;flex-direction:column;gap:8px}
-.mqp-burb{background:#fff;border-radius:12px;border-bottom-left-radius:4px;padding:11px 13px;
-  font-size:12.5px;line-height:1.45;text-align:left;box-shadow:0 1px 1px rgba(0,0,0,.06)}
-.mqp-burb.mia{background:var(--lima-suave);margin-left:16%;border-radius:12px;border-bottom-right-radius:4px}
-.mqp-nota{font-size:10.5px;color:var(--gris);text-align:center;margin-top:auto;padding-top:8px}
-
-/* ── pantallas: los sistemas dibujados con marco de navegador ─
-   Todo el contenido interno va CENTRADO o en grillas propias: son
-   ilustraciones, no columnas de texto de la página. */
-.screen{margin:0;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;color:var(--tinta)}
-.sc-top{display:flex;gap:6px;align-items:center;background:var(--papel-2);border-bottom:1px solid var(--linea);padding:10px var(--e2)}
-.sc-top i{width:10px;height:10px;border-radius:50%;background:#d3dde7}
-.sc-url{margin-left:var(--e1);background:#fff;border:1px solid var(--linea);border-radius:999px;font-size:11.5px;color:var(--gris);padding:3px 12px}
-.sc-body{padding:var(--e2);text-align:center}
-/* el pie va gris oscuro por defecto (fondo claro) y se aclara SOLO sobre
-   fondo oscuro: al revés, en la franja clara quedaba ilegible */
-.screen figcaption{font-size:13.5px;color:var(--gris);padding:12px var(--e2) var(--e2);text-align:center}
-.oscura .screen figcaption,.hero .screen figcaption{color:var(--gris-claro)}
-.sc-tabs{display:flex;gap:6px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
-.sc-tabs span{font-size:11px;font-weight:700;color:var(--gris);border:1px solid var(--linea);border-radius:999px;padding:3px 11px}
-.sc-tabs span.act{background:var(--tinta);border-color:var(--tinta);color:#fff}
-.sc-titulo{font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--gris);margin-bottom:10px;text-align:center}
-.scp-of{position:absolute;top:5px;left:5px;background:var(--rojo);color:#fff;font-style:normal;
-  font-size:9px;font-weight:800;letter-spacing:.05em;border-radius:5px;padding:2px 6px}
-.scp-foto{position:relative}
-.sc-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e1);margin-bottom:var(--e2)}
-.sck{background:var(--papel-2);border-radius:10px;padding:10px 6px;text-align:center}
-.sck small{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;color:var(--gris)}
-.sck b{font-size:13.5px;letter-spacing:-.02em}
-.sck.verde b{color:var(--lima-osc)}
-.sck.roja b{color:var(--rojo)}
-/* ── el gráfico, legible ──────────────────────────────────────
-   Antes: 12 barras sin meses, sin leyenda y sin números: no se
-   entendía nada. Ahora cada mes tiene su par ventas/gastos, su
-   nombre abajo, leyenda arriba y el último mes cantado. */
-.graf{margin-top:var(--e2)}
-.graf-ley{display:flex;gap:var(--e2);justify-content:center;margin-bottom:10px;font-size:11px;font-weight:700;color:var(--gris)}
-.graf-ley span{display:flex;align-items:center;gap:5px}
-.graf-ley i{width:10px;height:10px;border-radius:3px;display:block}
-.graf-cuerpo{display:flex;gap:4%;align-items:flex-end;justify-content:center;height:96px;
-  border-bottom:1px solid var(--linea);padding-bottom:2px}
-.mes{flex:1;max-width:66px;display:flex;flex-direction:column;justify-content:flex-end;height:100%;position:relative}
-.mes-par{display:flex;gap:3px;align-items:flex-end;height:100%;justify-content:center}
-.mes-par i{width:14px;border-radius:4px 4px 0 0;display:block}
-/* El gráfico tenía verde manzana contra ROSA, dos colores que no existen
-   en ningún otro lado de la marca, y era lo primero que se veía al entrar.
-   Ahora: la venta en el lima de la casa y el gasto en el azul de la
-   escala. Los meses pasados van apagados y el actual pleno, así que el
-   mes destacado se lee sin agregar un cuarto color. */
-.mes-par i.v{background:var(--lima-osc);opacity:.42}
-.mes-par i.g{background:var(--gris-claro);opacity:.5}
-.mes.hoy .mes-par i.v,.mes.hoy .mes-par i.g{opacity:1}
-.graf-pie{display:flex;gap:4%;justify-content:center;margin-top:6px}
-.graf-pie span{flex:1;max-width:66px;text-align:center;font-size:10.5px;font-weight:700;color:var(--gris);letter-spacing:.04em}
-.graf-pie span.hoy{color:var(--tinta)}
-.globo{position:absolute;top:-4px;left:50%;transform:translateX(-50%);background:var(--tinta);color:#fff;
-  font-size:10px;font-weight:800;border-radius:6px;padding:2px 7px;white-space:nowrap}
-.sc-prods{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e1)}
-.scp{background:var(--papel-2);border-radius:10px;padding:8px;text-align:center}
-/* fotos REALES de la tienda demo (miniaturas _th del storage, ~30 KB c/u);
-   el fondo gris queda de respaldo mientras carga */
-.scp-foto{display:block;height:96px;border-radius:8px;margin-bottom:6px;background:var(--papel-2);overflow:hidden}
-.scp-foto img{width:100%;height:100%;object-fit:cover;display:block}
-.scp b{display:block;font-size:12px}
-.scp small{display:block;color:var(--gris);font-size:11.5px;margin-bottom:5px}
-.scp-talles{display:flex;gap:4px;justify-content:center}
-.scp-talles em{font-style:normal;font-size:10px;font-weight:700;border:1px solid var(--linea);border-radius:5px;padding:1px 5px}
-.scp-talles em.no{color:var(--gris-claro);text-decoration:line-through;background:var(--papel-2)}
-.sc-mesas{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e1);margin-bottom:var(--e2)}
-.scm{border-radius:10px;padding:13px 0;font-weight:800;font-size:13px;text-align:center}
-.scm.libre{background:var(--papel-2);color:var(--gris)}
-.scm.ok{background:var(--lima-suave);color:var(--lima-osc)}
-.scm.pide{background:var(--calido-suave);color:var(--calido-osc)}
-.scm.cobra{background:var(--rojo-suave);color:var(--rojo)}
-.sc-lineas{display:grid;gap:var(--e1)}
-.scl{background:var(--papel-2);border-radius:9px;padding:9px 12px;font-size:12.5px;text-align:left}
-/* estados con color, como en el sistema real */
-.scl.ok{background:var(--lima-suave)}
-.scl.warn{background:var(--calido-suave)}
-.scl.mal{background:var(--rojo-suave)}
-.scb{border-radius:999px;padding:1px 9px;font-size:10.5px;margin-left:4px}
-.scb.ok{background:var(--lima-suave);color:var(--lima-osc)}
-.scb.full{background:var(--rojo-suave);color:var(--rojo)}
-.scb.libre{background:#fff;border:1px solid var(--linea);color:var(--gris)}
-
-/* ── tarjetas de rubro: estampitas, no párrafos (menos es más) ── */
-/* las dos caras del bot: ícono grande arriba y el texto a la izquierda,
-   que es distinto de .rub (centrado y para tarjetas cortas) */
-.tarj-bot .rub-ico{display:block;font-size:32px;line-height:1;margin-bottom:var(--e1)}
-/* OJO con el `>`: sin él, el <b> que resalta una frase ADENTRO del
-   párrafo también se volvía bloque y partía la oración al medio
-   (quedaba un ": te avisa…" huérfano en su propia línea) */
-.tarj-bot > b{display:block;font-size:18px;margin-bottom:6px;color:var(--tinta)}
-.tarj-bot p{margin:0}
-.tarj-bot p b{display:inline;font-size:inherit}
-.rub{text-align:center}
-.rub .rub-ico{display:block;font-size:34px;line-height:1;margin-bottom:var(--e1)}
-.rub b{display:block;font-size:16px;margin-bottom:2px}
-.rub p{text-align:center;font-size:14px;margin:0}
-
-/* ── pared de rubros (centrada: la lista es infinita a propósito) ── */
-.rubros{display:flex;flex-wrap:wrap;gap:var(--e1);justify-content:center;margin-top:var(--e3);text-align:center}
-.rchip{border:1px solid var(--linea);background:#fff;border-radius:999px;padding:8px 15px;font-size:14px;color:var(--gris)}
-.rchip.destacado{background:var(--lima);border-color:var(--lima);color:var(--lima-txt);font-weight:700}
-/* la tira son 28 fichas: van más chicas que los botones del día, si no
-   se comen media pantalla de celular para decir una sola cosa */
-.rubros-tira{margin-top:var(--e2);gap:7px}
-.rubros-tira .rchip{padding:6px 12px;font-size:13px}
-/* las fichas que SON un link a la landing del rubro: se diferencian de
-   las 28 de arriba (que son texto suelto) con tinta y peso, si no el
-   visitante no descubre que se puede tocar */
-.rchip-link{color:var(--tinta);font-weight:800;text-decoration:none;border-color:var(--gris-claro)}
-.rubros-tira .rchip-link{padding:9px 16px;font-size:14px}
-.rchip-link:hover{border-color:var(--calido);color:var(--calido-osc)}
-
-/* ── chat en vivo del cierre ────────────────────────────────── */
-.chatwrap{max-width:672px;margin:var(--e3) auto 0;text-align:left}
-.chat{background:#e7ecf2;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b)}
-.chat-hilo{max-height:380px;overflow-y:auto;display:flex;flex-direction:column}
-.chat-chips{display:flex;flex-wrap:wrap;gap:var(--e1);margin-top:var(--e1)}
-.chat-chip{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700;color:var(--tinta);cursor:pointer}
-.chat-envio{display:flex;gap:var(--e1);margin-top:var(--e2)}
-.chat-envio input{flex:1;border:1px solid var(--linea);border-radius:999px;padding:12px 18px;font-size:15px;color:var(--tinta);min-width:0}
-/* el "Mandar" del chat es una ACCIÓN: va cálido, como el resto de los botones */
-.chat-envio button{background:var(--calido);color:#fff;border:0;border-radius:999px;padding:12px 22px;font-weight:800;font-size:15px;cursor:pointer;font-family:Manrope,system-ui,sans-serif}
-.chat-envio button:disabled{background:var(--linea);color:var(--gris);cursor:wait}
-#chClip{background:#fff;border:1px solid var(--linea);padding:12px 15px;font-size:16px}
-/* el saludo cambia para invitar el adjunto */
-.chat-invita{font-size:12.5px;color:var(--gris);text-align:left;margin-top:6px}
-.chat-fin{display:none;background:var(--lima-suave);color:var(--lima-txt);border-radius:var(--radio);padding:var(--caja);font-weight:700;margin-top:var(--e2);text-align:center}
-.pensando{display:flex;gap:5px;padding:12px 4px}
-.pensando i{width:8px;height:8px;border-radius:50%;background:var(--gris-claro);animation:pns 1s infinite}
-.pensando i:nth-child(2){animation-delay:.18s}
-.pensando i:nth-child(3){animation-delay:.36s}
-@keyframes pns{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
-.chat-nota{font-size:13.5px;color:var(--gris-claro);margin-top:var(--e2);text-align:center;line-height:1.9}
-.wa-directo{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px}
-.cupo{color:var(--lima)}
-
-/* ── cierre ─────────────────────────────────────────────────── */
-.cierre .intro{margin-bottom:0}
-
-/* ── EL CELULAR ─────────────────────────────────────────────────
-   Dos problemas medidos el 13/08 con una captura real a 390px:
-   (1) la página DESBORDABA a la derecha (el texto del hero salía
-   cortado) porque los grids de los mockups tienen contenido que no
-   se puede achicar y, con `min-width:auto` por defecto, empujaban
-   todo. Se arregla con min-width:0 en los hijos de grid.
-   (2) "mucho amontonamiento de texto": tipografía más chica, más
-   interlineado y menos aire perdido entre franjas. */
-.grid > *,.hero-grid > *,.celus > *{min-width:0}
-.screen,.wa,.snap{max-width:100%}
-@media(max-width:560px){
-  /* la barra no entra en un celular: se va el subtítulo del logo y el link
-     de demos (que igual está en el botón del hero). Sin esto los cuatro
-     elementos estiraban la barra y con ella TODA la página */
-  .marca-txt span{display:none}
-  .barra-der .lnk{display:none}
-  .marca svg{width:28px;height:28px}
-  .marca-txt b{font-size:18px}
-  h1{font-size:26px;line-height:1.2}
-  h2{font-size:23px;line-height:1.2}
-  .lead{font-size:16px}
-  section{padding-block:var(--e4)}
-  .hero{padding-block:var(--e4)}
-  .intro{margin-bottom:var(--e3)}
-  .sc-kpis{grid-template-columns:repeat(2,1fr)}
-  .sc-prods{grid-template-columns:repeat(2,1fr)}
-  .sc-tabs span:nth-child(n+4){display:none}
-  /* los mockups, más compactos: un importe no se parte en dos líneas, así que
-     con la letra grande le fijan al mockup un ancho mínimo incómodo */
-  .sck b{font-size:16px}
-  .sck small{font-size:9.5px;letter-spacing:.03em}
-  .sc-bars{gap:3px;height:62px}
-  .kpi b{font-size:22px}
-  .scl,.snap .b,.sc-titulo{font-size:12.5px}
-  .hero-nota{font-size:13.5px}
-  .acciones{gap:var(--e1)}
-  .btn{padding:12px var(--e2);font-size:14.5px}
-}
 
 footer{background:var(--tinta);color:var(--gris-claro);padding-block:var(--e4);font-size:14px}
 .pie{display:flex;flex-direction:column;align-items:center;gap:var(--e1);text-align:center}
 .pie p{margin:0;text-align:center}
 footer a{color:#e2ecf5}
 footer b{color:#fff}
+
+@media(max-width:560px){
+  .barra-der{gap:10px}
+  .barra-der .lnk{display:none}
+  .barra-der .lnk-seg{display:inline;font-size:13px}
+  h1{font-size:26px;line-height:1.2}
+  h2{font-size:23px;line-height:1.2}
+  .lead{font-size:16px}
+  section{padding-block:var(--e4)}
+  .hero{padding-block:var(--e4)}
+  .intro{margin-bottom:var(--e3)}
+  .hero-nota{font-size:13.5px}
+  .acciones{gap:var(--e1)}
+  .btn{padding:12px var(--e2);font-size:14.5px}
+  .semaforo{gap:6px}
+  .sema b{font-size:21px}
+  .sema span{font-size:9.5px}
+}
 </style>
 </head>
-<body data-wa-default="Hola! Vi la página de respald.ar y quiero saber cómo sería para mi negocio.">
+<body data-wa-default="Hola! Vi la página de seguridad de respald.ar y quiero coordinar un chequeo para mi negocio.">
 
 <header>
   <div class="wrap barra">
-    <a class="marca" href="#" aria-label="respald.ar, soluciones informáticas">
+    <a class="marca" href="/" aria-label="respald.ar, soluciones informáticas">
       <img src="marca/logo-horizontal-transparent.png"
            srcset="marca/logo-horizontal-300w.png 300w, marca/logo-horizontal-600w.png 600w"
            sizes="200px" width="600" height="117" alt="respald.ar">
     </a>
     <span class="barra-der">
-      <a class="lnk" href="#demos">Demos en vivo</a>
+      <a class="lnk" href="#muestra">Informe de muestra</a>
       <a class="btn btn-lima btn-chico" href="#contacto">Hablemos</a>
     </span>
   </div>
 </header>
 
-<!-- 1 · HERO: el texto y la pantalla del tablero, lado a lado -->
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-txt">
-        <p class="eyebrow" style="color:var(--lima)">Sistemas a medida · San Juan</p>
-        <h1>Delegar no es perder el control.<br>Es <em>tenerlo por primera vez</em>.</h1>
+        <p class="eyebrow" style="color:var(--lima)">SEGURIDAD · SAN JUAN</p>
+        <h1>Lo probamos antes que ellos.</h1>
         <p class="lead">
-          Hacemos el sistema que tu negocio necesita: la carga, la cuenta y el
-          control los hace él. Vos, a vender.
+          Con tu permiso firmado, intentamos entrar a tu negocio como lo haría
+          un delincuente, y te mostramos qué arreglar.
         </p>
-        <div class="acciones">
-          <a class="btn btn-lima" href="#contacto">Contame qué necesitás</a>
-          <a class="btn btn-borde" href="#demos">Ver los que ya andan</a>
+        <div class="acciones apilado">
+          <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
+          <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
         </div>
-        <!-- El precio vivía en la pantalla 11 de 15,6 (medido el 21/08 en
-             producción, a 375px). Es el dato que más se busca y el que más
-             tarde llegaba: acá entra en la primera. -->
-        <p class="pildora-precio">💰 <b>Se arma a medida</b> · todo incluido · presupuesto cerrado</p>
-        <p class="hero-nota">Presupuesto cerrado y fecha de entrega · <b class="cupo">tomamos 3 proyectos por mes</b></p>
+        <p class="hero-nota">Se arma a medida · sin paquetes cerrados</p>
       </div>
-      <figure class="screen">
-        <div class="sc-top"><i></i><i></i><i></i><span class="sc-url">tunegocio.ar/tablero</span></div>
-        <div class="sc-body">
-          <div class="sc-kpis">
-            <span class="sck"><small>VENDISTE</small><b>$4.812.300</b></span>
-            <span class="sck"><small>GASTASTE</small><b>$3.107.900</b></span>
-            <span class="sck verde"><small>TE QUEDÓ</small><b>$1.704.400</b></span>
-            <span class="sck roja"><small>POR PAGAR</small><b>$486.200</b></span>
-          </div>
-          <div class="graf">
-            <div class="graf-ley"><span><i style="background:var(--lima-osc)"></i>Ventas</span><span><i style="background:var(--gris-claro)"></i>Gastos</span></div>
-            <div class="graf-cuerpo">
-              <div class="mes"><div class="mes-par"><i class="v" style="height:52%"></i><i class="g" style="height:41%"></i></div></div>
-              <div class="mes"><div class="mes-par"><i class="v" style="height:63%"></i><i class="g" style="height:44%"></i></div></div>
-              <div class="mes"><div class="mes-par"><i class="v" style="height:58%"></i><i class="g" style="height:47%"></i></div></div>
-              <div class="mes hoy"><span class="globo">+31%</span><div class="mes-par"><i class="v" style="height:86%"></i><i class="g" style="height:46%"></i></div></div>
-            </div>
-            <div class="graf-pie"><span>MAY</span><span>JUN</span><span>JUL</span><span class="hoy">AGO</span></div>
-          </div>
-          <div class="sc-lineas" style="margin-top:var(--e2)">
-            <span class="scl">📈 Ojo: la harina te subió 18% en la boleta de hoy</span>
-          </div>
+
+      <aside class="informe" id="muestra" aria-label="Informe de seguridad de ejemplo">
+        <div class="informe-cab">
+          <span>Informe de ejemplo</span>
+          <b>9 hallazgos</b>
         </div>
-        <figcaption>Tu negocio, en una pantalla.</figcaption>
-      </figure>
+        <div class="semaforo">
+          <div class="sema rojo"><b>2</b><span>Rojos</span></div>
+          <div class="sema naranja"><b>3</b><span>Naranjas</span></div>
+          <div class="sema amarillo"><b>4</b><span>Amarillos</span></div>
+        </div>
+        <ul class="hallazgos">
+          <li><i class="dot rojo"></i><span><b>Pedidos de otros clientes</b><small>Se pueden ver desde una cuenta común.</small></span></li>
+          <li><i class="dot naranja"></i><span><b>Mail falsificable</b><small>Falta SPF, DKIM y DMARC.</small></span></li>
+          <li><i class="dot amarillo"></i><span><b>Clave repetida</b><small>Aparece en una filtración conocida.</small></span></li>
+        </ul>
+        <p class="ojo"><b>Ojo:</b> se pueden ver pedidos de otros clientes.</p>
+      </aside>
     </div>
   </div>
 </section>
 
-<!-- 1a · DEMOS REALES, ARRIBA DE TODO.
-     Pelá, 20/08/2026: "el que llegue a esa página se pierde" y "podríamos
-     estar mostrando un montón de cosas para vender y no lo estamos
-     mostrando". Las dos cosas se arreglan con el mismo movimiento: la
-     PRUEBA sube al segundo lugar, antes del argumento. Antes había que
-     bajar 7 pantallas de texto para ver la primera pantalla real.
-     Se agrupa por CLIENTE y no por función: lo que se vende no es un
-     turnero suelto, es el negocio entero online. Y se murió la barbería
-     inventada: teniendo el turnero real de Casa Valkiria, mostrar uno de
-     mentira debajo del título "esto no es una maqueta" era regalarle la
-     duda al que mira. Todos los links son públicos y se probaron uno por
-     uno el 20/08. Las capturas se sacan con Edge headless (ver la receta
-     en el README): --headless=new, un --user-data-dir por captura y
-     --window-size=480,900. -->
-<section class="oscura" id="demos">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow">Tocalo vos, desde tu celular</p>
-      <h2><span id="nDemos">8</span> pantallas que están andando ahora mismo</h2>
-      <p class="lead">
-        No son maquetas. Son tres negocios de San Juan con sus precios de
-        hoy: entrá y recorrelas. Y abajo, el otro lado del mostrador.
-      </p>
-    </div>
-
-    <p class="fila-tit">Lo que ve tu cliente</p>
-
-    <div class="celus tres">
-      <figure class="celu">
-        <div class="celu-marco"><img src="demos/valkiria-turnos.jpg" alt="Turnero online de Casa Valkiria" loading="lazy"></div>
-        <div class="celu-info">
-          <figcaption><b>Casa Valkiria</b>Estética. Las clientas eligen, sacan turno y dejan la seña solas, a la hora que sea.</figcaption>
-          <div class="celu-links">
-            <a href="https://aval.ar/turnos/casa-valkiria" target="_blank" rel="noopener">Sacar un turno</a>
-            <a href="https://aval.ar/casa-valkiria" target="_blank" rel="noopener">Su página</a>
-            <a href="https://aval.ar/gift/casa-valkiria" target="_blank" rel="noopener">Regalar una gift</a>
-            <a href="https://aval.ar/productos/casa-valkiria" target="_blank" rel="noopener">Sus productos</a>
-          </div>
-        </div>
-      </figure>
-
-      <figure class="celu">
-        <div class="celu-marco"><img src="demos/local.jpg" alt="Web propia de Siciliano" loading="lazy"></div>
-        <div class="celu-info">
-          <figcaption><b>Siciliano</b>Restaurante. Su dominio y su diseño, y la carta cambia desde el mismo sistema.</figcaption>
-          <div class="celu-links">
-            <a href="https://sicilianoresto.com.ar" target="_blank" rel="noopener">Su web</a>
-            <a href="https://sicilianoresto.com.ar/carta.html" target="_blank" rel="noopener">La carta con QR</a>
-            <a href="https://aval.ar/reservar/siciliano" target="_blank" rel="noopener">Reservar una mesa</a>
-          </div>
-        </div>
-      </figure>
-
-      <figure class="celu">
-        <div class="celu-marco"><img src="demos/diosas.jpg" alt="Tienda online de Diosas Odiosas" loading="lazy"></div>
-        <div class="celu-info">
-          <figcaption><b>Diosas Odiosas</b>Ropa. Vende de noche con el mismo stock del local: talles, cuotas y transferencia.</figcaption>
-          <div class="celu-links">
-            <a href="https://aval.ar/tienda/diosas-odiosas" target="_blank" rel="noopener">Entrar a la tienda</a>
-          </div>
-        </div>
-      </figure>
-    </div>
-
-    <!-- 1a-bis · Y AHORA EL OTRO LADO DEL MOSTRADOR.
-         Pelá, 20/08: "eso realmente es lo que deberíamos vender?". No.
-         Todo lo de arriba es lo que ve el cliente DE TU CLIENTE, que es
-         lo más fácil de copiar y lo que te hace comparar por precio. Lo
-         que el dueño COMPRA son los números, y no estaba en ninguna
-         pantalla. Va acá adentro y no en una sección propia para no
-         pagar otro encabezado. -->
-    <p class="fila-tit">Y esto es tu lado del mostrador</p>
-
-    <div class="grid g2">
-      <figure class="screen">
-        <div class="sc-top"><i></i><i></i><i></i><span class="sc-url">tunegocio.ar/reportes</span></div>
-        <div class="sc-body">
-          <div class="sc-tabs"><span class="act">Ventas</span><span>Caja</span><span>Gastos</span><span>Stock</span><span>Personal</span></div>
-          <div class="sc-titulo">Agosto · del 1 al 20</div>
-          <div class="sc-kpis">
-            <span class="sck"><small>VENDISTE</small><b>$4.812.300</b></span>
-            <span class="sck"><small>GASTASTE</small><b>$3.107.900</b></span>
-            <span class="sck verde"><small>TE QUEDÓ</small><b>$1.704.400</b></span>
-            <span class="sck roja"><small>POR PAGAR</small><b>$486.200</b></span>
-          </div>
-          <div class="sc-lineas">
-            <span class="scl ok">📈 Agosto viene <b>31% arriba</b> de julio</span>
-            <span class="scl warn">⏰ Vencen <b>$486.200</b> esta semana</span>
-          </div>
-        </div>
-        <figcaption>Los números, sin que nadie arme una planilla.</figcaption>
-      </figure>
-
-      <figure class="screen">
-        <div class="sc-top"><i></i><i></i><i></i><span class="sc-url">tunegocio.ar/salon</span></div>
-        <div class="sc-body">
-          <div class="sc-mesas">
-            <span class="scm ok">M1</span><span class="scm pide">M2</span><span class="scm ok">M3</span><span class="scm cobra">M4</span>
-            <span class="scm libre">M5</span><span class="scm pide">M6</span><span class="scm libre">M7</span><span class="scm ok">M8</span>
-          </div>
-          <div class="sc-lineas">
-            <span class="scl ok">🍝 Mesa 2 → <b>cocina</b>: 2 sorrentinos</span>
-            <span class="scl ok">🥤 Mesa 2 → <b>barra</b>: 2 limonadas</span>
-            <span class="scl warn">💵 Mesa 4 · pre-cuenta <b>$38.500</b></span>
-          </div>
-        </div>
-        <figcaption>El pedido se parte solo: cocina y barra.</figcaption>
-      </figure>
-    </div>
-
-    <p class="pie-cta">
-      Si tenés flota, agenda o depósito, esta pantalla es la de tu rubro.
-      <a class="btn btn-lima btn-chico" href="#contacto">Quiero ver la mía</a>
-    </p>
-  </div>
-</section>
-
-<!-- 1c · EL BOT, CON SECCIÓN PROPIA.
-     Pelá, 20/08: "necesito vender, necesito que me contraten". Esto es
-     lo que la competencia NO tiene y lo único que el prospecto puede
-     PROBAR en la mesa, en treinta segundos. Estaba repartido en cuatro
-     lugares de la página (un momento del día, una fila de la tabla, un
-     chip y el chat del final) y en ninguno tenía sección, prueba ni
-     números. simplific.ar vende SOLO un bot de WhatsApp a USD 500.
-
-     ⚠️ Los números de abajo se contaron de la base el 20/08/2026 y son
-     de negocios reales. Si se tocan, se vuelven a contar; no se estiman:
-       114 = select count(distinct de) from wa_entrantes
-        96 = gastro_gastos con origen='whatsapp' (los 96 traen la foto).
-             OJO: "gastos con comprobante" da 110, pero 15 los subió
-             alguien desde el panel y NO son del bot. El número que se
-             publica es el que la frase promete, no el más grande.
-       276 = negocio_chats de un cliente, 04/08 al 19/08 (253 con IA)
-       139 = redes_entrantes (110 contestados por la IA)
-     ⚠️ Y NO se promete lo que no corre: el único bot público que el
-     visitante puede tocar hoy es el de la web de Siciliano (Nino). El
-     "🤖 ¿Te ayudo?" del turnero de Valkiria NO es IA (es una ayuda
-     escrita, sin modelo), así que no se linkea como demo del bot. -->
-<section class="clara" id="bot">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow">Lo que no tiene ningún otro</p>
-      <h2>Un empleado más, que vive en el WhatsApp</h2>
-      <p class="lead">
-        No es un contestador de preguntas frecuentes pegado por afuera.
-        Trabaja adentro de tu sistema: mira tu carta, tu stock, tus
-        horarios, tus proveedores y tus números de verdad.
-      </p>
-    </div>
-
-    <div class="grid g2">
-      <div class="tarj tarj-bot">
-        <span class="rub-ico">📸</span>
-        <b>Vos le hablás a él</b>
-        <p>Le mandás la foto de la boleta y te contesta en el momento:
-        cargado, cuánto, a quién y cuándo vence. Le preguntás cómo viene
-        el mes y te lo dice. Tu gente le manda los remitos desde el
-        camión, o el gasto del día desde el mostrador.</p>
-      </div>
-      <div class="tarj tarj-bot">
-        <span class="rub-ico">💬</span>
-        <b>Él le habla a tus clientes</b>
-        <p>En tu página web, en Instagram, en Facebook y por WhatsApp,
-        con lo que vos tenés cargado. <b>Si el dato no está, no lo
-        inventa</b>: te avisa para que contestes vos. Y si alguien del
-        local ya está contestando, el bot se calla solo.</p>
-      </div>
-    </div>
-
-    <p class="fila-tit">Lo que lleva hecho, contado de la base el 20/08/2026</p>
-    <div class="numeros">
-      <span class="num"><b>114</b><small>personas le escribieron</small></span>
-      <span class="num"><b>96</b><small>gastos cargados mandando la foto de la boleta</small></span>
-      <span class="num"><b>276</b><small>charlas atendidas en la web de un cliente, en 15 días</small></span>
-      <span class="num"><b>139</b><small>mensajes de Instagram y Facebook</small></span>
-    </div>
-
-    <p class="pie-cta">
-      El de Siciliano está atendiendo ahora en su web. Preguntale lo que quieras.
-      <a class="btn btn-lima btn-chico" href="https://sicilianoresto.com.ar" target="_blank" rel="noopener">Hablar con el bot</a>
-    </p>
-  </div>
-</section>
-
-<!-- 1b · UN MARTES CUALQUIERA — el camino completo, contado como un día.
-     Reemplaza a la lista de funciones: el cliente no compra "módulos",
-     compra un día en el que no tuvo que acordarse de nada. El color del
-     punto hace el argumento solo. -->
-<section class="clara" id="dia">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow">Cómo funciona, de verdad</p>
-      <h2>Un martes cualquiera</h2>
-      <!-- El lead explicaba el color de los puntos y la referencia de acá
-           abajo lo vuelve a explicar tres líneas después. Se queda la
-           referencia, que además se ve. -->
-      <p class="lead">
-        Un día entero de tu negocio, de punta a punta. Mirá el color de
-        los puntos.
-      </p>
-
-      <p class="rubros-tit">¿Cuál es tu rubro?</p>
-      <div class="rubros" id="rubros" role="group" aria-label="Elegí tu rubro">
-        <button type="button" class="rubro" data-rubro="gastro"     aria-pressed="true">Gastronomía</button>
-        <button type="button" class="rubro" data-rubro="ferreteria" aria-pressed="false">Ferretería</button>
-        <button type="button" class="rubro" data-rubro="ropa"       aria-pressed="false">Ropa</button>
-        <button type="button" class="rubro" data-rubro="turnos"     aria-pressed="false">Estética</button>
-        <button type="button" class="rubro" data-rubro="transporte" aria-pressed="false">Transporte</button>
-      </div>
-      <p class="rubros-otro">
-        ¿El tuyo no está? Se arma igual: lo que cambia es el vocabulario,
-        no el sistema.
-      </p>
-
-      <p class="dia-ref">
-        <span class="ref vos">Lo hacés vos</span>
-        <span class="ref solo">Lo hace el sistema</span>
-        <span class="ref cliente">Lo hace tu cliente</span>
-      </p>
-    </div>
-
-    <div class="dia plegado" id="diaLista">
-
-      <div class="mom solo">
-        <span class="hora">07:30</span>
-        <div>
-          <b>Todavía estás durmiendo.</b>
-          <p>En el mail ya tenés el cierre de ayer: lo que entró, lo que
-          salió y lo que te quedó. Con la comparación que nunca te
-          sentás a hacer: <b>el martes pasado habías vendido 18%
-          menos</b>.</p>
-        </div>
-      </div>
-
-      <div class="mom vos">
-        <span class="hora">09:00</span>
-        <div>
-          <b>Llega el proveedor.</b>
-          <p>Le sacás una foto a la boleta, la mandás por WhatsApp y
-          <b>te contesta ahí mismo</b>: "cargado, $184.500, vence el 20.
-          Ojo: la harina te subió 18% contra la compra de hace veinte
-          días". No te enterás a fin de mes: te enterás con el tipo
-          todavía parado en la puerta.</p>
-        </div>
-      </div>
-
-      <div class="mom solo">
-        <span class="hora">11:00</span>
-        <div>
-          <b>Entra el personal.</b>
-          <p>Fichan con el celular. Esas horas son las mismas con las que
-          después se arma el sueldo, así que nadie las vuelve a escribir
-          en ningún lado.</p>
-        </div>
-      </div>
-
-      <div class="mom cliente">
-        <span class="hora">12:30</span>
-        <div>
-          <b>Se sienta la primera mesa y escanea el QR.</b>
-          <p>Ve tu carta con fotos y precios de hoy, con los platos que
-          querés empujar marcados como recomendados. <b>Lo que se acabó
-          no aparece</b>, así que nadie pide algo que no tenés.</p>
-        </div>
-      </div>
-
-      <div class="mom cliente">
-        <span class="hora">12:45</span>
-        <div>
-          <b>Piden desde el celular, sin esperar a nadie.</b>
-          <p>El pedido entra derecho y se parte solo: los platos salen en
-          la cocina y las bebidas en la barra. Y cuando eligen la
-          milanesa, la carta les ofrece <b>lo que vos decidiste que va con
-          eso</b>: la guarnición, el vino, el postre. El mozo que nunca se
-          olvida de ofrecer.</p>
-        </div>
-      </div>
-
-      <div class="mom cliente">
-        <span class="hora">13:10</span>
-        <div>
-          <b>Necesitan algo y llaman al mozo desde el celular.</b>
-          <p>Le llega el aviso al que atiende esa mesa. Nadie levanta la
-          mano ni se queda mirando al salón esperando que alguien lo
-          mire.</p>
-        </div>
-      </div>
-
-      <div class="mom vos">
-        <span class="hora">13:40</span>
-        <div>
-          <b>Mediodía lleno.</b>
-          <p>Los que no quieren usar el celular le piden al mozo de toda
-          la vida, y él lo carga en el suyo. Las dos formas caen en la
-          misma comanda, así que la cuenta de esa mesa es una sola.</p>
-        </div>
-      </div>
-
-      <div class="mom cliente">
-        <span class="hora">14:20</span>
-        <div>
-          <b>Piden la cuenta y califican a Nacho, el mozo.</b>
-          <p>La calificación es <b>de él, no del local</b>: se la lleva a
-          donde vaya a trabajar. Después le aparece tu alias para dejar
-          propina y el link para calificarte en Google, justo cuando
-          acaban de comer bien.</p>
-        </div>
-      </div>
-
-      <div class="mom cliente">
-        <span class="hora">16:30</span>
-        <div>
-          <b>Alguien reserva desde tu web.</b>
-          <p>Elige el día, deja la seña y le llega la confirmación. La
-          mesa queda tomada y <b>la plata entra a tu cuenta</b>, no a la
-          nuestra.</p>
-        </div>
-      </div>
-
-      <div class="mom solo">
-        <span class="hora">18:00</span>
-        <div>
-          <b>Salen solos los mails a los que no vuelven.</b>
-          <p>A los que comieron y hace tres meses que no aparecen les
-          llega un mail tuyo. No lo escribiste hoy: se arma con la lista
-          que el sistema ya tiene, lleva el link para darse de baja y
-          después <b>sabés quién lo abrió</b>. Los mensajes que te entran
-          por Instagram y Facebook los contesta la misma IA.</p>
-        </div>
-      </div>
-
-      <div class="mom vos">
-        <span class="hora">20:30</span>
-        <div>
-          <b>La mesa 4 pide la cuenta.</b>
-          <p>Son seis y pagan por separado: dos con transferencia, el
-          resto en efectivo. Se divide en la pantalla y cada parte queda
-          anotada donde va.</p>
-        </div>
-      </div>
-
-      <div class="mom vos">
-        <span class="hora">00:30</span>
-        <div>
-          <b>Cerrás la caja.</b>
-          <p>El sistema te dice cuánto tendría que haber, contás y
-          confirmás. Si falta, sabés de cuánto es la diferencia esta
-          misma noche y no dentro de un mes.</p>
-        </div>
-      </div>
-
-      <div class="mom solo">
-        <span class="hora">01:30</span>
-        <div>
-          <b>Ya te fuiste a tu casa.</b>
-          <p>El sistema repasa el día solo: una comanda quedó abierta, un
-          producto se vendió por debajo de lo que te cuesta y el seguro
-          de la camioneta vence el jueves. Todo eso te espera en el mail
-          de mañana.</p>
-        </div>
-      </div>
-
-      <div class="mom solo">
-        <span class="hora">Fin<br>de mes</span>
-        <div>
-          <b>Los sueldos.</b>
-          <p>Salen de las horas que ya fichó cada uno, con los adelantos
-          que se llevaron durante el mes ya descontados. No hay un Excel
-          aparte.</p>
-        </div>
-      </div>
-
-      <div class="dia-fin">
-        <div class="cuenta">
-          <b>En todo el día, vos tocaste el sistema cuatro veces.</b>
-          <span>Una foto, un mediodía de mozo, un cobro y el cierre de
-          caja. El resto lo hizo el sistema, o lo hicieron tus propios
-          clientes desde su celular.</span>
-        </div>
-      </div>
-
-    </div>
-
-    <p class="dia-mas" id="diaMas">
-      <button type="button" class="btn btn-borde" id="diaVerMas">
-        Seguir el día hasta el cierre de caja
-      </button>
-      <small>Quedan <b id="diaFaltan">9</b> momentos, hasta que cerrás la caja y te vas a tu casa.</small>
-    </p>
-  </div>
-</section>
-
-<!-- 1c · LA COMPARACIÓN — contra el sistema que YA tiene.
-     Ojo con el encuadre: la tabla habla de "hoy" en general, y a Fudo
-     se lo nombra UNA vez y solo para reconocer lo que hace bien. Nada
-     de afirmar qué NO tiene un producto ajeno: si una sola fila es
-     inexacta, el cliente desarma la página entera. -->
-<section class="oscura" id="falta">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow">La diferencia</p>
-      <h2>Anotar, anotan todos</h2>
-      <p class="lead" id="vsLead">
-        Fudo es muy bueno en lo suyo, y lo suyo es el salón: la comanda,
-        la cocina, el cobro. No venimos a discutirle eso. Venimos por las
-        otras veinte horas del día, las que igual terminás haciendo vos.
-      </p>
-    </div>
-
-    <div class="vs">
-      <div class="vs-cab">
-        <span></span>
-        <span>Como lo hacés hoy</span>
-        <span class="destaca">Como queda con nosotros</span>
-      </div>
-
-      <!-- Se cayeron dos filas el 20/08 ("preguntar cómo viene el mes" y
-           "Instagram y Facebook"): la sección del bot, que ahora va más
-           arriba, las cuenta enteras y con números. Repetirlas acá era
-           media pantalla para decir dos veces lo mismo. Las tres que
-           quedan son las que el bot NO dice. -->
-      <div class="vs-f">
-        <b>El otro negocio que tenés</b>
-        <span class="hoy"><i>Hoy</i>Otro sistema, otro abono, otra clave</span>
-        <span class="nos"><i>Con nosotros</i>El mismo sistema, con los dos adentro</span>
-      </div>
-
-      <div class="vs-f">
-        <b>Tu mejor empleado</b>
-        <span class="hoy"><i>Hoy</i>Es un usuario más, y lo que hizo bien se pierde cuando se va</span>
-        <span class="nos"><i>Con nosotros</i>Se lleva su propia calificación a donde vaya a trabajar</span>
-      </div>
-
-      <div class="vs-f">
-        <b>Cuando te falta algo</b>
-        <span class="hoy"><i>Hoy</i>Lo pedís y esperás a que algún día lo saquen</span>
-        <span class="nos"><i>Con nosotros</i>Se hace, porque el sistema es tuyo y lo hacemos nosotros</span>
-      </div>
-    </div>
-
-    <p class="pie-cta">
-      Nada de eso es magia: es lo que ya viste andando acá arriba.
-      <a class="btn btn-lima btn-chico" href="#contacto">Quiero esto en mi negocio</a>
-    </p>
-  </div>
-</section>
-
-<!-- 7 · ANDANDO HOY + DE QUIÉN ES.
-     Eran DOS secciones con dos encabezados (los módulos y la tira de
-     logos) para decir la misma cosa: esto corre en negocios de verdad.
-     Juntas pesaban 1,4 pantallas; con un solo encabezado, la mitad. -->
-<section class="clara" id="hicimos">
-  <div class="wrap">
-    <div class="intro">
-      <p class="eyebrow">Andando hoy, en negocios reales</p>
-      <h2>Lo que ya está funcionando</h2>
-      <p class="lead">
-        Si lo tuyo se parece a algo de esto, la mitad del camino ya está hecha.
-      </p>
-    </div>
-    <div class="modulos">
-      <span class="mod"><i>🛍️</i><b>Tienda online</b></span>
-      <span class="mod"><i>🍽️</i><b>Salón y comanda</b></span>
-      <span class="mod"><i>🚚</i><b>Flota y viajes</b></span>
-      <span class="mod"><i>📅</i><b>Turnos con seña</b></span>
-      <span class="mod"><i>⏰</i><b>Reloj y sueldos</b></span>
-      <span class="mod"><i>🧾</i><b>Facturación ARCA</b></span>
-      <span class="mod"><i>💸</i><b>Gastos por foto</b></span>
-      <span class="mod"><i>📦</i><b>Stock y depósito</b></span>
-      <span class="mod"><i>💳</i><b>Caja y cierres</b></span>
-      <span class="mod"><i>🤖</i><b>Bot de WhatsApp</b></span>
-      <span class="mod"><i>🌐</i><b>Tu página web</b></span>
-      <span class="mod"><i>⭐</i><b>Reputación</b></span>
-    </div>
-
-    <!-- Los rubros vivían en una sección propia que se cortó por larga
-         (commit "La mitad de la pagina afuera"). Pelá, 20/08: falta
-         mostrar todo lo que podemos hacer. Vuelven, pero como una tira
-         de fichas adentro de esta sección: cuestan un tercio de pantalla
-         y contestan la única pregunta que se hace el que entra, que es
-         "¿el mío está?". El selector del día sigue con cinco: sumar uno
-         ahí es escribirle la jornada entera, no agregar una ficha. -->
-    <p class="logos-tit">Y esto se arma para el rubro que tengas</p>
-    <div class="rubros rubros-tira">
-      <span class="rchip">Ferretería</span><span class="rchip">Kiosco</span><span class="rchip">Panadería</span><span class="rchip">Carnicería</span><span class="rchip">Verdulería</span><span class="rchip">Rotisería</span><span class="rchip">Heladería</span><span class="rchip">Farmacia</span><span class="rchip">Óptica</span><span class="rchip">Pet shop</span><span class="rchip">Veterinaria</span><span class="rchip">Vivero</span><span class="rchip">Librería</span><span class="rchip">Taller</span><span class="rchip">Gomería</span><span class="rchip">Lavadero</span><span class="rchip">Lubricentro</span><span class="rchip">Hotel y cabañas</span><span class="rchip">Gimnasio</span><span class="rchip">Cancha de pádel</span><span class="rchip">Barbería</span><span class="rchip">Consultorio</span><span class="rchip">Odontología</span><span class="rchip">Academia</span><span class="rchip">Estudio contable</span><span class="rchip">Distribuidora</span><span class="rchip">Mayorista</span><span class="rchip destacado">El tuyo</span>
-    </div>
-    <p class="rubros-otro">
-      ¿No está el tuyo? Mejor: los que nadie hizo son los que más nos gustan.
-    </p>
-
-    <!-- 21/08/2026 · ACÁ ESTABA LA TIRA DE LOGOS y se fue.
-         Decía "corriendo hoy en estos negocios" con Diosas, Siciliano,
-         LORSAL y Valkiria: los mismos cuatro que la sección de demos ya
-         muestra ARRIBA, con nombre, captura real y link que abre. Era la
-         versión floja de una prueba que ya diste, y costaba 0,4
-         pantallas para repetirse.
-         En su lugar van las puertas a las landings de cada rubro, que es
-         lo que sí faltaba: una página entera escrita para ese negocio,
-         con su prueba y su precio. Sirven para la publicidad y sirven
-         para mandarle el link justo a un prospecto por WhatsApp. -->
-    <p class="logos-tit">Y hay una página entera para tu rubro</p>
-    <div class="rubros rubros-tira">
-      <a class="rchip rchip-link" href="turnos.html">📅 Turnos con seña</a>
-      <a class="rchip rchip-link" href="gastronomia.html">🍽️ Gastronomía</a>
-      <a class="rchip rchip-link" href="tienda.html">🛍️ Tienda y stock</a>
-      <a class="rchip rchip-link" href="whatsapp.html">🤖 El bot de WhatsApp</a>
-      <a class="rchip rchip-link" href="transporte.html">🚚 Transporte</a>
-    </div>
-  </div>
-</section>
-
-<!-- 9b · LA PLATA, en su propio momento y con lo que incluye -->
 <section>
   <div class="wrap">
     <div class="intro">
-      <p class="eyebrow">Cuánto sale</p>
-      <h2>Un turnero suelto sale más que esto</h2>
-      <!-- La franja entera de Aval.ar ocupaba una pantalla y media
-           y mandaba al visitante a OTRO producto justo antes del presupuesto.
-           Queda como una línea: se dice, y no desvía el embudo. -->
-      <p class="lead">
-        Y si querés arrancar de a poco: el registro laboral de
-        <a href="https://aval.ar" target="_blank" rel="noopener">Aval.ar</a>
-        es nuestro y lo podés usar, nos compres o no.
-      </p>
+      <p class="eyebrow">Qué revisamos</p>
+      <h2>Tres chequeos, una misma idea: entrar antes que ellos.</h2>
+      <p class="lead">Elegimos el nivel según lo que uses todos los días. Se arma a medida.</p>
     </div>
-    <!-- 21/08/2026 · TRES ESCALONES, NO CUATRO TARJETAS.
-         La comparación con lo de afuera dejó de ser tarjeta y bajó a
-         una línea: cuatro columnas no entran, y ahí abajo no compite
-         con los planes que sí queremos que se lean.
-
-         24/08/2026 · EL DEL MEDIO CAMBIÓ DE ARGUMENTO. Era la promo de
-         $50.000 con el precio congelado 12 meses. El problema no era el
-         número: era que ese plan NO EXISTÍA del otro lado. El sistema
-         cobra por `planes_modulos`, y ahí viven dos claves y nada más
-         (`_sistema` $40.000 y `_sistema_bot` $60.000). O sea que quien
-         entraba a comprar los $50.000 no tenía cómo pagarlos. Ahora el
-         escalón del medio es el que el sistema sabe cobrar, y la
-         diferencia se escribe en lo que realmente cambia el día del
-         dueño: Avi, que atiende y carga cosas por él. -->
-    <div class="precios">
-      <!-- 12/10/2026 · UN SOLO PLAN (Pelá: "todo esto a medida, con un
-           presupuesto cerrado"). El escalón sin Avi se fue: en planes_modulos
-           quedó apagado y aval.ar/comprar ya no lo ofrece. -->
-      <div class="pr destacado">
-        <span class="pr-rot">Todo adentro · con Avi</span>
-        <b class="pr-num">Presupuesto<small> a medida</small></b>
-        <span class="pr-sub">El sistema entero, y el asistente adentro</span>
-        <ul>
-          <li>Ventas, caja, stock y facturación en ARCA</li>
-          <li>Turnos o comanda, según tu rubro, con seña</li>
-          <li>Reloj, sueldos y tu página web</li>
-          <li><b>Avi te atiende el WhatsApp</b>: horarios, precios, stock y pedidos, a cualquier hora</li>
-          <li><b>Le mandás la foto y queda cargado</b>: boletas, gastos, lo que comprás</li>
-          <li><b>Te pasamos tu sistema viejo</b> e instalación y capacitación incluidas</li>
+    <div class="grid g3">
+      <article class="tarj paquete">
+        <span class="paq-ico">⚡</span>
+        <span class="paq-rot">Chequeo Express</span>
+        <h3>Lo primero que ve un atacante.</h3>
+        <ul class="lista-check">
+          <li>Web y dominio</li>
+          <li>Mails falsificables</li>
+          <li>Claves filtradas</li>
+          <li>WhatsApp y redes con doble verificación</li>
         </ul>
-        <span class="pr-nota">Presupuesto a medida · sin permanencia</span>
-      </div>
-      <div class="pr">
-        <span class="pr-rot">A medida</span>
-        <b class="pr-num">Presupuesto<small> cerrado</small></b>
-        <span class="pr-sub">De 3 a 6 semanas</span>
-        <ul>
-          <li>Todo lo de arriba</li>
-          <li>Hecho para cómo trabajás vos</li>
-          <li>Lo que hoy hacés a mano, automático</li>
-          <li>Precio y fecha por escrito, antes de empezar</li>
-          <li>Instalación y capacitación incluidas</li>
+      </article>
+      <article class="tarj paquete">
+        <span class="paq-ico">🔎</span>
+        <span class="paq-rot">Chequeo Completo</span>
+        <h3>Todo el local, no solo la puerta.</h3>
+        <ul class="lista-check">
+          <li>Todo lo del Express</li>
+          <li>Prueba de intrusión a tu web o sistema</li>
+          <li>Accesos de empleados</li>
+          <li>Respaldos</li>
+          <li>Equipos y wifi</li>
         </ul>
-        <span class="pr-nota">Se cotiza en la primera charla</span>
-      </div>
+      </article>
+      <article class="tarj paquete">
+        <span class="paq-ico">📅</span>
+        <span class="paq-rot">Guardia mensual</span>
+        <h3>La seguridad no se hace una vez.</h3>
+        <ul class="lista-check">
+          <li>Re-chequeo cada mes</li>
+          <li>Aviso de filtraciones</li>
+          <li>Arreglos chicos</li>
+        </ul>
+      </article>
     </div>
-    <!-- 24/08/2026: acá terminaba el precio y no había por dónde comprar.
-         La única salida de toda la página era el WhatsApp, así que el que
-         se decidía un domingo a la noche tenía que esperar. La compra vive
-         en aval.ar (ahí están las cuentas y ahí cobra Mercado Pago) y
-         campana.js le arma el link con el rubro y la campaña adentro. -->
-    <div class="acciones" style="justify-content:center;margin-top:var(--e3)">
-      <a class="btn btn-lima btn-grande" id="irComprar" data-comprar="" href="https://aval.ar/comprar?de=respaldar">Empezar ahora</a>
-      <a class="btn btn-borde-t" data-wa="Hola! Vi los planes en respald.ar y quiero que me cuentes cuál me sirve." href="#">Prefiero que me lo cuentes</a>
-    </div>
-    <p class="lead mt-3">
-      Afuera, <b>un turnero suelto</b> te sale más o menos lo mismo que el
-      plan entero. Y hace una sola cosa: cada sistema con su abono, y
-      ninguno se habla con el otro. Tener uno de este nivel dejó de ser
-      caro, y eso también es la IA.
-    </p>
+    <p class="nota-medida">Se arma a medida, según el tamaño y lo que uses todos los días.</p>
   </div>
 </section>
 
-<!-- 9c · LO QUE TE SACA EL MIEDO -->
 <section class="clara">
   <div class="wrap">
     <div class="intro">
-      <p class="eyebrow">Antes de que preguntes</p>
-      <h2>Lo que puede salir mal, por escrito</h2>
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2>Cuatro pasos, sin sorpresas.</h2>
     </div>
-    <div class="grid g3 compacto">
-      <div class="tarj rub"><span class="rub-ico">📅</span><b>Si nos pasamos de la fecha</b><p>Lo resolvemos sin vueltas.</p></div>
-      <div class="tarj rub"><span class="rub-ico">🔓</span><b>Si te querés ir</b><p>Sin permanencia. Te vas cuando quieras.</p></div>
-      <div class="tarj rub"><span class="rub-ico">💾</span><b>Tus datos son tuyos</b><p>Te los llevás en Excel cuando los pidas.</p></div>
-      <div class="tarj rub"><span class="rub-ico">🎓</span><b>Si tu gente no sabe</b><p>Los capacitamos. Está incluido.</p></div>
-      <div class="tarj rub"><span class="rub-ico">🛠️</span><b>Si algo se rompe</b><p>Nos escribís y lo arreglamos nosotros.</p></div>
-      <div class="tarj rub"><span class="rub-ico">💬</span><b>Si tenés una duda</b><p>Hablás con quien lo hizo, no con un call center.</p></div>
+    <div class="linea-t pasos4">
+      <div class="hito"><span class="punto">✍️</span><b>Firmamos</b><small>Permiso escrito, alcance claro y confidencialidad.</small></div>
+      <div class="hito"><span class="punto">🔎</span><b>Probamos</b><small>Intentamos entrar como lo haría un delincuente.</small></div>
+      <div class="hito"><span class="punto">📋</span><b>Te mostramos</b><small>Informe con prioridades y qué arreglar primero.</small></div>
+      <div class="hito"><span class="punto">🔧</span><b>Arreglamos</b><small>Lo resolvemos o te acompañamos con tu técnico.</small></div>
     </div>
   </div>
 </section>
 
-<!-- 9d · QUIÉN LO HACE -->
-<section class="oscura">
+<section>
   <div class="wrap">
-    <div class="firma">
-      <!-- Guardar la foto de estudio como demos/foto-pela.jpg (cuadrada o
-           apaisada, la recorta el CSS). Si no está, quedan las iniciales. -->
-      <span class="firma-foto"><img src="demos/foto-pela.jpg" alt="Víctor Pelá Martínez"
-        onerror="this.remove()"><em>VM</em></span>
-      <div class="firma-txt">
-        <p class="eyebrow">Quién te lo va a hacer</p>
-        <h2>Soy Víctor "Pelá" Martínez</h2>
-        <p class="lead">
-          Tengo un restaurante en San Juan y hace años uso inteligencia
-          artificial para producir. Primero fueron videos; hoy son los sistemas
-          que corren en mi propio negocio y en los de mis clientes.
-          <b>El que te va a atender soy yo.</b>
-        </p>
-      </div>
+    <div class="intro">
+      <p class="eyebrow">Por qué confiar</p>
+      <h2>Tu permiso, tus reglas.</h2>
+    </div>
+    <div class="grid g2 confianza">
+      <div class="tarj"><b>Permiso firmado siempre</b><p>No tocamos nada sin tu autorización escrita y el alcance acordado.</p></div>
+      <div class="tarj"><b>Confidencialidad</b><p>Lo que vemos queda entre nosotros. No contamos datos de tu negocio.</p></div>
+      <div class="tarj"><b>No rompemos nada</b><p>Probamos con cuidado, avisamos antes y dejamos todo como estaba.</p></div>
+      <div class="tarj"><b>Marco legal</b><p>Nos regimos por el art. 153 bis del Código Penal y la Ley 25.326.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 11 · CIERRE: el asistente entrevista y a nosotros nos llega el resumen -->
-<section class="oscura cierre" id="contacto">
+<section class="oscura" id="contacto">
   <div class="wrap">
-    <div class="intro" style="margin-bottom:0">
-      <h2>Contale al asistente qué necesitás</h2>
-      <p class="lead">
-        Un par de preguntas, y te contactamos con el presupuesto en la mano.
-      </p>
-      <!-- Los tres pasos vivían en una sección propia media pantalla más
-           arriba. Acá valen más: el que está por escribir quiere saber
-           qué pasa DESPUÉS de escribir. -->
-      <div class="linea-t">
-        <div class="hito"><span class="cuando">DÍA 1</span><span class="punto">💬</span><b>Charlamos</b><small>Sin compromiso</small></div>
-        <div class="hito"><span class="cuando">DÍA 3</span><span class="punto">📝</span><b>Presupuesto cerrado</b><small>Con fecha</small></div>
-        <div class="hito"><span class="cuando">SEMANA 3</span><span class="punto">🚀</span><b>Andando</b><small>Y te enseñamos</small></div>
+    <div class="intro">
+      <p class="eyebrow">Empezá por saber</p>
+      <h2>Pedí tu chequeo.</h2>
+      <p class="lead">Contanos qué usás y coordinamos. Se arma a medida.</p>
+      <div class="acciones apilado">
+        <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
+        <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
       </div>
-    </div>
-    <div class="chatwrap">
-      <div class="chat">
-        <div class="chat-hilo" id="chHilo"></div>
-        <div class="chat-chips" id="chChips"></div>
-        <div class="chat-envio" id="chEnvio">
-          <button id="chClip" title="Mandar fotos, planillas o PDFs">📎</button>
-          <input id="chTxt" placeholder="Contame de tu negocio…" autocomplete="off">
-          <button id="chBtn">Mandar</button>
-        </div>
-        <input type="file" id="chArchivos" multiple style="display:none"
-               accept=".jpg,.jpeg,.png,.webp,.pdf,.csv,.xls,.xlsx,.doc,.docx">
-        <div class="chat-fin" id="chFin">✔ Listo. Ya nos llegó tu resumen: te contactamos con el presupuesto armado.</div>
-      </div>
-      <p class="chat-nota">
-        Esta charla es la prueba de manejo: es la misma IA que va a trabajar adentro de tu sistema.<br>
-        <a class="wa-directo" data-wa href="https://wa.me/5492644123194">¿Preferís hablar conmigo? Escribime por WhatsApp →</a>
-      </p>
     </div>
   </div>
 </section>
 
-<script>
-/* ══════════════════════════════════════════════════════════════════
-   LA PÁGINA HABLA EL IDIOMA DEL QUE ENTRA
-   El visitante elige su rubro y el día se reescribe con SU vocabulario.
-   Textos escritos, no generados: es instantáneo, no falla y no cuesta
-   por visita. El rubro queda en la URL (?rubro=ferreteria), así el
-   vendedor manda un link que ya le habla al cliente.
-   El de gastronomía NO está acá: se lee del HTML al arrancar, para que
-   exista un solo original y no haya dos versiones que se desincronicen.
-   ══════════════════════════════════════════════════════════════════ */
-(function(){
-  var NUM = {1:"una vez",2:"dos veces",3:"tres veces",4:"cuatro veces",5:"cinco veces",6:"seis veces"};
-
-  var R = {
-    ferreteria:{
-      cierre:"Una foto, la mercadería que entró, las ventas del mostrador, lo que se llevó el de siempre y el cierre de caja.",
-      vsLead:"El sistema de la caja anota lo que vendés, y está bien que lo haga. El problema empieza después: el remito del proveedor, el vencimiento, el stock que no cierra y las horas del que atiende el mostrador.",
-      dia:[
-        ["07:30","solo","Todavía estás durmiendo.","En el mail ya tenés el cierre de ayer: lo que entró, lo que salió y lo que te quedó. Con un aviso abajo: <b>la pintura te subió 22%</b> en las últimas tres compras."],
-        ["09:00","vos","Llega el proveedor.","Le sacás una foto al remito y lo mandás por WhatsApp. Eso es todo lo que hacés. El gasto queda cargado con el proveedor, el monto y <b>la fecha en que vence</b>."],
-        ["10:30","vos","Entra la mercadería.","Cargás lo que llegó y el sistema te pregunta a cuánto lo compraste. Con eso ya sabe <b>cuánto ganás en cada venta</b>, sin que hagas la cuenta."],
-        ["11:00","solo","Entra el personal.","Fichan con el celular. Esas horas son las mismas con las que después se arma el sueldo, así que nadie las vuelve a escribir."],
-        ["13:00","vos","Mostrador lleno.","Pasás cada cosa por el <b>lector de código de barras</b> y entra al ticket con su precio: no la buscás en una lista de mil. El que paga en efectivo tiene su precio y el que paga con tarjeta el suyo, sin que nadie saque la cuenta a mano."],
-        ["13:20","vos","El de siempre se lleva y paga a fin de mes.","Se lo anotás a su nombre y queda en su cuenta corriente. Cuando venga a pagar está todo junto, sin buscar papelitos ni acordarte de memoria."],
-        ["16:30","cliente","Alguien compra desde tu tienda online.","Elige, paga y le llega el aviso. Sale del <b>mismo stock</b> que el del mostrador, así que no vendés dos veces lo que tenés una sola vez."],
-        ["18:00","solo","Al que compró una vez le llega un mail tuyo.","A los que compraron y hace tres meses que no vuelven les sale un mail con lo que entró nuevo. Se manda solo, con el link de baja, y <b>después sabés quién lo abrió</b>. Los mensajes de Instagram y Facebook los contesta la misma IA."],
-        ["20:30","vos","Cerrás la caja.","El sistema te dice cuánto tendría que haber, contás y confirmás. Si falta, sabés de cuánto es la diferencia esta misma noche."],
-        ["01:30","solo","Ya te fuiste a tu casa.","El sistema repasa el día: un producto se vendió por debajo de lo que te cuesta, quedan tres unidades de algo que se vende todas las semanas y el seguro del local vence el jueves."],
-        ["Fin<br>de mes","solo","Los sueldos.","Salen de las horas que ya fichó cada uno, con los adelantos que se llevaron durante el mes ya descontados. No hay un Excel aparte."]
-      ]
-    },
-    ropa:{
-      cierre:"Una foto, la ropa nueva cargada, las ventas del local, un cambio de talle y el cierre de caja.",
-      vsLead:"Contar la ropa es lo fácil. Lo que cansa es que el talle que vendiste recién en el local siga figurando disponible en la web, y que a fin de mes las cuentas las termines haciendo vos.",
-      dia:[
-        ["07:30","solo","Todavía estás durmiendo.","En el mail está el cierre de ayer y un aviso: del jean que más vendés <b>te quedan dos del talle M</b>."],
-        ["09:00","vos","Llega mercadería nueva.","Le sacás una foto al remito y lo mandás por WhatsApp. El gasto queda cargado con el proveedor y el vencimiento."],
-        ["10:30","vos","La cargás una sola vez.","Ponés la prenda con sus talles y sus colores, y esa misma carga sirve para <b>el local y para la tienda online</b>. No la subís dos veces."],
-        ["11:00","solo","Entra el personal.","Fichan con el celular, y esas horas son las que después arman el sueldo."],
-        ["13:00","vos","Vendés en el local.","Elegís talle y color, y el stock de <b>esa combinación</b> baja solo. Cada línea del ticket lleva la foto de la prenda: la misma remera en negro y en blanco se lee casi igual, y así ves de un vistazo que estás cobrando lo que se lleva."],
-        ["16:30","cliente","Entra una venta por la web.","Elige talle y color, paga y le llega el aviso. Sale del mismo stock, así que <b>no le vendés algo que ya no está</b>."],
-        ["18:00","solo","A las clientas les llega la temporada nueva.","A las que compraron y hace tres meses que no vuelven les sale un mail con lo que entró. Se manda solo, con el link de baja, y <b>después sabés quién lo abrió</b>. Los mensajes de Instagram y Facebook los contesta la misma IA."],
-        ["19:00","vos","Vienen a cambiar un talle.","Lo cambiás en la pantalla: vuelve el que entregó y sale el que se lleva. Los dos quedan bien contados."],
-        ["21:00","vos","Cerrás la caja.","El sistema te dice cuánto tendría que haber, contás y confirmás. Si falta, sabés de cuánto es la diferencia hoy."],
-        ["01:30","solo","Ya te fuiste a tu casa.","El sistema repasa el día: una prenda se vendió con menos margen del que pusiste y hay tres talles a punto de quedarse sin nada."],
-        ["Fin<br>de mes","solo","Los sueldos.","Salen de las horas fichadas y de lo que vendió cada una, con las comisiones y los adelantos ya calculados."]
-      ]
-    },
-    turnos:{
-      cierre:"Una foto de la boleta, la atención del día, un cobro y el cierre de caja.",
-      vsLead:"Una agenda te muestra los turnos, y está bien. Pero la seña, la ficha de la clienta, los insumos y el sueldo de las chicas terminan viviendo en otro lado. Casi siempre, en tu cabeza.",
-      dia:[
-        ["07:30","solo","Todavía estás durmiendo.","En el mail está el cierre de ayer y cómo viene el mes: <b>12% arriba del anterior</b>."],
-        ["09:00","vos","Llega el pedido de insumos.","Le sacás una foto a la boleta y la mandás por WhatsApp. Queda el gasto cargado, con el proveedor y el vencimiento."],
-        ["10:00","cliente","Alguien saca turno desde tu web.","Elige entre los horarios que tenés libres de verdad, deja la seña y <b>la plata entra a tu cuenta</b>. La agenda se ocupa sola."],
-        /* 🔴 21/08/2026 · ACÁ HABÍA UNA PROMESA QUE NO SE CUMPLE.
-           Decía que cuando se cae un turno el sistema le avisa solo a
-           las que estaban anotadas esperando ese horario. La lista de
-           espera EXISTE, pero vive en el módulo de reservas de
-           restaurante y arranca APAGADA para todas las empresas
-           (`espera_activa` en false, ver avalar-reservas-lista-espera):
-           una estética que compre por esta página no la tiene. Se
-           borró el momento en vez de suavizarlo: media verdad en una
-           página de venta es lo que hace que el cliente desarme
-           después todo lo demás, que sí es cierto.
-           Si algún día se prende para estética, vuelve tal cual. */
-        ["11:00","solo","Entra el personal.","Fichan con el celular. Esas horas son las mismas con las que después se arma el sueldo."],
-        ["14:00","solo","A la que viene mañana le llega el recordatorio.","Sin que nadie se acuerde de mandarlo. La que no viene y no avisa es <b>el agujero más caro</b> que tiene una agenda."],
-        ["16:00","vos","Atendés, y le sacás la foto.","El antes y el después quedan guardados <b>en la ficha de ella</b>, junto con qué se le hizo, con qué producto y quién la atendió. La próxima sesión no depende de tu memoria, y cuando quiere ver cómo viene, se lo mostrás."],
-        ["16:40","solo","Le descuenta la sesión del combo.","Había comprado el combo de cuatro peelings por la web. Al cerrar el turno se descuenta sola y <b>le quedan dos</b>. Si después cancela, la sesión le vuelve: nadie lleva esa cuenta a mano."],
-        ["17:00","vos","Cobrás lo que no entra en un combo.","Y si te pagan con una gift card que le regalaron, el saldo se descuenta y queda registrado de dónde salió esa plata."],
-        ["19:00","solo","A la que le toca volver, le llega el mensaje.","A las que hace más de cuarenta días que no vienen les sale un mail para que retomen. Se manda solo, con el link de baja, y <b>después sabés quién lo abrió</b>. Los mensajes de Instagram y Facebook los contesta la misma IA."],
-        ["20:30","vos","Cerrás la caja.","El sistema te dice cuánto tendría que haber entre efectivo, transferencias y señas. Contás y confirmás."],
-        ["01:30","solo","Ya te fuiste.","El sistema repasa el día: quedaron dos turnos sin confirmar para mañana y hay un hueco de dos horas a la tarde que se puede ofrecer."],
-        ["Fin<br>de mes","solo","Los sueldos y las comisiones.","Salen de las horas fichadas y de lo que atendió cada una, con los adelantos ya descontados."]
-      ]
-    },
-    transporte:{
-      cierre:"Una foto del ticket, un viaje cargado, un adicional anotado y un cheque.",
-      vsLead:"Acá casi no hay sistema que reemplazar: esto vive en un cuaderno, un Excel y tres grupos de WhatsApp. Los viajes se facturan de memoria y los gastos del camión aparecen cuando ya los pagaste.",
-      dia:[
-        ["07:30","solo","Todavía estás durmiendo.","En el mail están los viajes de ayer, lo que facturaste y lo que te falta cobrar. Con un aviso: <b>el seguro del acoplado vence el jueves</b>."],
-        ["08:00","vos","El chofer carga combustible.","Te manda la foto del ticket por WhatsApp y el gasto queda cargado <b>al camión que lo gastó</b>, no a una bolsa general."],
-        ["10:00","solo","Sale un viaje a Mendoza.","Los kilómetros los pone el sistema, que ya conoce esa ruta. Nadie los adivina ni los escribe de memoria."],
-        ["09:30","solo","El rendimiento te avisa.","El camión de Gómez viene haciendo 2,1 kilómetros por litro cuando hacía 2,6. El sistema lo saca solo de los tickets de combustible y los kilómetros de los viajes, así que <b>lo ves ahora y no dentro de tres meses</b>."],
-        ["12:00","vos","Cargás un viaje nuevo.","Desde el celular, con el cliente, la carga y la tarifa. Si el camión descarga en varios lugares, las paradas van dentro del mismo viaje: es un flete y una factura, con más kilómetros."],
-        ["12:30","vos","El chofer esperó cuatro horas para descargar.","Lo cargás como adicional y queda marcado <b>para reclamárselo al cliente</b>, con su cartel en Cobranza hasta que lo cobres. Eso, el peón y el segundo lugar de entrega son la plata que hoy se pierde por no anotarla en el momento."],
-        ["15:00","solo","La factura sale del viaje.","Con los datos que ya están cargados. No la escribís de nuevo, y <b>no se te escapa ningún viaje sin facturar</b>."],
-        ["18:00","vos","Entra un cheque a 60 días.","Queda anotado con <b>las dos fechas</b>: cuándo te lo dieron y cuándo se cobra. Así sabés con qué plata contás y para cuándo."],
-        ["19:00","solo","El cliente que dejó de darte carga.","El sistema te marca a los que hace dos meses que no te llaman y les manda un mail tuyo. Se arma con la lista que ya tenés cargada y <b>después sabés quién lo abrió</b>."],
-        ["20:00","solo","Aviso de mantenimiento.","A la camioneta le faltan 800 kilómetros para el service. El sistema lo sabe porque los kilómetros salen de los viajes que ya cargaste."],
-        ["01:30","solo","Ya te fuiste a tu casa.","El sistema repasa el día: un viaje quedó sin factura y hay un gasto sin camión asignado."],
-        ["Fin<br>de mes","solo","Los sueldos de los choferes.","Salen de las horas y de los viajes que hizo cada uno, con los adicionales por viaje ya sumados."]
-      ]
-    }
-  };
-
-  var cont = document.querySelector("#dia .dia");
-  /* ⚠️ anclado a #rubros: hay otros `.rubro` en la sección de casos */
-  var botones = [].slice.call(document.querySelectorAll("#rubros .rubro"));
-  if(!cont || !botones.length) return;
-
-  var cuadro = cont.querySelector(".dia-fin");
-  var vsLead = document.getElementById("vsLead");
-
-  /* ── EL DÍA ARRANCA PLEGADO ───────────────────────────────────
-     Se ven los primeros 5 momentos y el botón dice cuántos faltan.
-     El número se CUENTA del DOM, igual que el del cierre: cada rubro
-     tiene un día de largo distinto (11, 12 o 13 momentos) y un número
-     escrito a mano quedaría mintiendo en cuanto se toque uno. */
-  var VISIBLES = 4;
-  var masBox = document.getElementById("diaMas");
-  var masBtn = document.getElementById("diaVerMas");
-  var masNum = document.getElementById("diaFaltan");
-
-  function actualizarPliegue(){
-    if(!masBox) return;
-    var tapados = Math.max(0, cont.querySelectorAll(".mom").length - VISIBLES);
-    if(!cont.classList.contains("plegado") || !tapados){ masBox.hidden = true; return; }
-    masBox.hidden = false;
-    if(masNum) masNum.textContent = tapados;
-  }
-
-  if(masBtn) masBtn.addEventListener("click", function(){
-    cont.classList.remove("plegado");
-    masBox.hidden = true;
-  });
-
-  /* el original del HTML es el rubro de gastronomía */
-  R.gastro = {
-    cierre: cuadro.querySelector("span").innerHTML,
-    vsLead: vsLead.innerHTML,
-    dia: [].slice.call(cont.querySelectorAll(".mom")).map(function(m){
-      var quien = m.classList.contains("solo") ? "solo"
-                : m.classList.contains("cliente") ? "cliente" : "vos";
-      return [m.querySelector(".hora").innerHTML, quien,
-              m.querySelector("b").innerHTML, m.querySelector("p").innerHTML];
-    })
-  };
-
-  function pintar(clave){
-    var r = R[clave]; if(!r) return;
-    var html = r.dia.map(function(m){
-      return '<div class="mom '+m[1]+'"><span class="hora">'+m[0]+'</span>'+
-             '<div><b>'+m[2]+'</b><p>'+m[3]+'</p></div></div>';
-    }).join("");
-    cont.innerHTML = html;
-    cont.appendChild(cuadro);
-
-    /* el número del cierre se CUENTA, no se escribe: si mañana se suma o
-       se saca un momento, el texto no puede quedar mintiendo */
-    var veces = r.dia.filter(function(m){ return m[1]==="vos"; }).length;
-    cuadro.querySelector("b").innerHTML = "En todo el día, vos tocaste el sistema "+(NUM[veces]||veces+" veces")+".";
-    cuadro.querySelector("span").innerHTML = r.cierre;
-
-    vsLead.innerHTML = r.vsLead;
-    actualizarPliegue();
-
-    botones.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.rubro===clave ? "true":"false"); });
-
-    /* El botón de comprar viaja con el rubro que eligió acá (24/08/2026).
-       Si ya se tomó el trabajo de decir que tiene una ferretería, el paso 1
-       de aval.ar/comprar no se lo puede volver a preguntar. Los nombres son
-       distintos de los dos lados porque acá son etiquetas de la página y
-       allá son los rubros REALES de la base: la traducción vive acá. */
-    var irA = { gastro:"gastronomia", ferreteria:"comercio", ropa:"tienda",
-                turnos:"estetica", transporte:"transporte" }[clave];
-    var boton = document.getElementById("irComprar");
-    if(boton && irA){
-      var u = new URL(boton.href, location.href);
-      u.searchParams.set("rubro", irA);
-      boton.href = u.toString();
-    }
-  }
-
-  function elegir(clave, mover){
-    if(!R[clave]) return;
-    cont.classList.add("cambiando");
-    setTimeout(function(){ pintar(clave); cont.classList.remove("cambiando"); }, 120);
-    try{
-      localStorage.setItem("respaldar_rubro", clave);
-      var u = new URL(location.href);
-      if(clave==="gastro") u.searchParams.delete("rubro"); else u.searchParams.set("rubro", clave);
-      history.replaceState(null,"",u);
-    }catch(e){}
-    if(mover) document.getElementById("dia").scrollIntoView({behavior:"smooth",block:"start"});
-  }
-
-  botones.forEach(function(b){
-    b.addEventListener("click", function(){ elegir(b.dataset.rubro, false); });
-  });
-
-  /* al entrar: manda el link (?rubro=), después lo que eligió la vez pasada */
-  var inicial = null;
-  try{
-    inicial = new URLSearchParams(location.search).get("rubro") || localStorage.getItem("respaldar_rubro");
-  }catch(e){}
-  if(inicial && R[inicial] && inicial!=="gastro") pintar(inicial);
-  actualizarPliegue();
-})();
-
-
-/* Cuántas pantallas reales estamos mostrando: se CUENTAN los links de la
-   sección, no se escribe el número. Si mañana se suma o se saca una demo,
-   el título no puede quedar mintiendo. */
-(function(){
-  var n = document.querySelectorAll("#demos .celu-links a").length;
-  var cartel = document.getElementById("nDemos");
-  if(cartel && n) cartel.textContent = n;
-})();
-
-
-/* El recepcionista: la MISMA edge function del entrevistador comercial
-   (entrevista-ia, tipo "sistemas") que ya entrevista prospectos, guarda la
-   charla y manda el resumen del analista por mail. Acá solo vive la cara. */
-(function(){
-  var FN  = "https://ysbqvxebkxwylmmzrsjj.supabase.co/functions/v1/entrevista-ia";
-  var ADJ = "https://ysbqvxebkxwylmmzrsjj.supabase.co/functions/v1/entrevista-adjunto";
-  var KEY = "sb_publishable_GsUGCK8H38vIRXUOP8WEpQ_qUFW8JVw";
-  var hilo = document.getElementById("chHilo"), chips = document.getElementById("chChips");
-  var txt = document.getElementById("chTxt"), btn = document.getElementById("chBtn");
-  var envio = document.getElementById("chEnvio"), fin = document.getElementById("chFin");
-  var clip = document.getElementById("chClip"), inputArch = document.getElementById("chArchivos");
-  var ocupado = false;
-  var MAX_MB = 15;
-
-  var sid;
-  try{
-    sid = localStorage.getItem("deleg_sid");
-    if(!sid){ sid = "deleg_" + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("deleg_sid", sid); }
-  }catch(_){ sid = "deleg_" + Date.now(); }
-
-  var msjs = [];
-  try{ msjs = JSON.parse(sessionStorage.getItem("deleg_chat") || "[]"); }catch(_){}
-
-  function burb(quien, texto){
-    var d = document.createElement("div");
-    d.className = "burb " + (quien === "yo" ? "mia" : "suya");
-    var p = document.createElement("p"); p.textContent = texto; d.appendChild(p);
-    hilo.appendChild(d); hilo.scrollTop = hilo.scrollHeight;
-  }
-  function pensar(){
-    var d = document.createElement("div"); d.className = "pensando";
-    d.innerHTML = "<i></i><i></i><i></i>";
-    hilo.appendChild(d); hilo.scrollTop = hilo.scrollHeight; return d;
-  }
-  function ponerChips(sugs){
-    chips.innerHTML = "";
-    (sugs || []).slice(0,3).forEach(function(s){
-      var b = document.createElement("button");
-      b.className = "chat-chip"; b.textContent = s;
-      b.onclick = function(){ preguntar(s); };
-      chips.appendChild(b);
-    });
-  }
-  function guardar(){ try{ sessionStorage.setItem("deleg_chat", JSON.stringify(msjs)); }catch(_){} }
-  function terminar(){
-    envio.style.display = "none"; chips.innerHTML = ""; fin.style.display = "block";
-    try{ sessionStorage.setItem("deleg_chat_fin", "1"); }catch(_){}
-    /* ESTA es la conversión de verdad: la entrevista terminó y el resumen
-       ya salió por mail. Es el evento que hay que optimizar en Meta, no
-       el clic ni la visita. Si algún día no se dispara, la campaña queda
-       aprendiendo a traer gente que mira y se va. */
-    try{ if(window.fbq) window.fbq("track","Lead",{content_name:"entrevista completa"}); }catch(_){}
-  }
-
-  function preguntar(texto, adjuntos){
-    texto = String(texto || "").trim();
-    if(ocupado || !texto) return;
-    ocupado = true; btn.disabled = true;
-    burb("yo", texto);
-    msjs.push({rol:"usuario", texto:texto});
-    guardar(); ponerChips([]);
-    var espera = pensar();
-    function listoTurno(){ ocupado = false; btn.disabled = false; txt.focus(); }
-    function intentar(n){
-      fetch(FN, {
-        method:"POST",
-        headers:{ "Content-Type":"application/json", "Authorization":"Bearer " + KEY, "apikey":KEY },
-        body: JSON.stringify({ sid:sid, tipo:"sistemas", nombre:"", puesto:"", marca:"respaldar", mensajes:msjs, adjuntos:(adjuntos || []) })
-      })
-      .then(function(r){ return r.json(); })
-      .then(function(d){
-        if(d && d.reintentar && n < 3){ setTimeout(function(){ intentar(n+1); }, 1500); return; }
-        espera.remove();
-        var resp = (d && d.respuesta) ? d.respuesta : "Uy, me trabé un segundo. ¿Me repetís eso último?";
-        msjs.push({rol:"avi", texto:resp});
-        guardar(); burb("avi", resp);
-        if(d && d.listo){ terminar(); } else ponerChips(d && d.sugerencias);
-        listoTurno();
-      })
-      .catch(function(){
-        if(n < 3){ setTimeout(function(){ intentar(n+1); }, 1500); return; }
-        espera.remove();
-        burb("avi", "Se me cortó la conexión 😕 Probá de nuevo en un ratito, la charla queda guardada.");
-        listoTurno();
-      });
-    }
-    intentar(1);
-  }
-
-  btn.onclick = function(){ var v = txt.value; txt.value = ""; preguntar(v); };
-  txt.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); btn.onclick(); } });
-
-  /* ── adjuntos: fotos, planillas, PDFs y Word. Se suben primero a la edge
-     entrevista-adjunto (bucket privado) y el turno viaja con los ids: las
-     fotos, PDFs y CSV la IA los mira en vivo. ── */
-  clip.onclick = function(){ if(!ocupado) inputArch.click(); };
-  inputArch.onchange = function(){
-    var lista = Array.prototype.slice.call(inputArch.files || []);
-    inputArch.value = "";
-    if(ocupado || !lista.length) return;
-    ocupado = true; btn.disabled = true; clip.disabled = true;
-    var aviso = document.createElement("div");
-    aviso.className = "burb suya";
-    aviso.innerHTML = "<p>⏳ Recibiendo " + (lista.length === 1 ? "el archivo…" : "los archivos…") + "</p>";
-    hilo.appendChild(aviso); hilo.scrollTop = hilo.scrollHeight;
-    var ids = [], nombres = [], fallaron = [], i = 0;
-    function fin_(){
-      aviso.remove();
-      ocupado = false; btn.disabled = false; clip.disabled = false;
-      if(fallaron.length) burb("avi", "No me llegó " + fallaron.join(", ") + " 😕 Probá de nuevo, o si pesa mucho sacale una foto a lo importante.");
-      if(!ids.length){ txt.focus(); return; }
-      var suyo = txt.value.trim(); txt.value = "";
-      preguntar("📎 " + nombres.join(", ") + (suyo ? "\n" + suyo : ""), ids);
-    }
-    function siguiente(){
-      if(i >= lista.length){ fin_(); return; }
-      var f = lista[i++];
-      if(!f.size || f.size > MAX_MB * 1024 * 1024){ fallaron.push(f.name + (f.size ? " (pesa más de " + MAX_MB + " MB)" : "")); siguiente(); return; }
-      var fd = new FormData();
-      fd.append("sid", sid); fd.append("file", f, f.name);
-      fetch(ADJ, { method:"POST", headers:{ "Authorization":"Bearer " + KEY, "apikey":KEY }, body:fd })
-        .then(function(r){ return r.json(); })
-        .then(function(d){
-          if(d && d.ok && d.id){ ids.push(d.id); nombres.push(d.archivo || f.name); }
-          else fallaron.push(f.name);
-          siguiente();
-        })
-        .catch(function(){ fallaron.push(f.name); siguiente(); });
-    }
-    siguiente();
-  };
-
-  // La apertura es enlatada (costo cero). Si había charla guardada, se repone.
-  if(msjs.length){
-    msjs.forEach(function(m){ burb(m.rol === "usuario" ? "yo" : "avi", m.texto); });
-    var listo = false;
-    try{ listo = sessionStorage.getItem("deleg_chat_fin") === "1"; }catch(_){}
-    if(listo) terminar();
-  } else {
-    burb("avi", "¡Hola! 👋 Contame qué negocio tenés y qué es lo que más tiempo te come todos los días. Y si tenés a mano la planilla que usás o una foto de tu cuaderno, mandámela con el clip 📎: con eso entiendo el doble.");
-    ponerChips(["Tengo un local y vendo", "Doy turnos o reservas", "Manejo gente o vehículos"]);
-  }
-})();
-</script>
-
-<!-- El WhatsApp que no se pierde. campana.js le arma el mensaje y le
-     mete el rótulo de campaña, y dispara el evento Contact del píxel. -->
-<a class="wa-flota" data-wa="Hola! Vi la página de respald.ar y quiero saber cómo sería para mi negocio." href="#"><i>💬</i>Escribime</a>
+<a class="wa-flota" data-wa="Hola! Vi la página de seguridad de respald.ar y quiero coordinar un chequeo para mi negocio." href="#"><i>💬</i>Escribime</a>
 
 <footer>
   <div class="wrap pie">
@@ -1907,8 +387,6 @@ footer b{color:#fff}
   </div>
 </footer>
 
-<!-- El píxel, de dónde vino el visitante y los eventos. La home no
-     tenía NADA de medición: ver el encabezado de campana.js. -->
 <script src="campana.js"></script>
 
 </body>
