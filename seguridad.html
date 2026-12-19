@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguridad · respald.ar</title>
+<meta name="description" content="Con tu permiso firmado, probamos la seguridad de tu negocio como lo haría un delincuente y te mostramos qué arreglar. Chequeo Express, Chequeo Completo y Guardia mensual.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seguridad · Lo probamos antes que ellos">
+<meta property="og:description" content="Con tu permiso firmado, intentamos entrar a tu negocio como lo haría un delincuente, y te mostramos qué arreglar.">
+<meta property="og:url" content="https://respald.ar/seguridad">
+<meta property="og:image" content="https://respald.ar/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#0f2a4a;
+  --tinta-2:#16385f;
+  --calido:#ff8a3d;
+  --calido-osc:#c2540b;
+  --calido-txt:#2a1503;
+  --lima:#c8ee3d;
+  --lima-osc:#6f8c0e;
+  --papel:#ffffff;
+  --papel-2:#eef2f7;
+  --gris:#586b7e;
+  --gris-claro:#aabfd3;
+  --linea:#dde5ed;
+  --rojo:#c2453a;
+  --lima-txt:#1e2b06;
+  --lima-suave:#e7f5cf;
+  --calido-suave:#ffe8d6;
+  --rojo-suave:#fbe4e1;
+
+  --e1:8px;
+  --e2:16px;
+  --e3:24px;
+  --e4:40px;
+  --e5:72px;
+
+  --caja:24px;
+  --caja-b:23px;
+  --radio:16px;
+
+  --medallon:34px;
+  --gap-medallon:14px;
+
+  --intro:76ch;
+  --ancho:1120px;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--papel);color:var(--tinta);
+  font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--ancho);margin:0 auto;padding-inline:var(--e3)}
+
+h1,h2,h3{margin:0 0 var(--e2);line-height:1.14;letter-spacing:-.02em;text-wrap:balance;
+  font-family:'Poppins',Manrope,system-ui,sans-serif}
+h1{font-size:clamp(30px,4.6vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3.2vw,36px);font-weight:800}
+h3{font-size:18px;font-weight:700;margin-bottom:var(--e1)}
+p{margin:0 0 var(--e2);text-align:justify;hyphens:auto;text-wrap:pretty}
+p:last-child{margin-bottom:0}
+.eyebrow{
+  font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--tinta-2);margin-bottom:var(--e2)
+}
+.lead{font-size:clamp(17px,1.9vw,21px);color:var(--gris)}
+.intro{max-width:var(--intro);margin:0 auto var(--e4);text-align:center}
+.intro p{text-align:center}
+.intro .acciones{justify-content:center}
+
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linea)}
+.barra{display:flex;align-items:center;justify-content:space-between;gap:var(--e2);height:64px}
+.marca{display:flex;align-items:center;text-decoration:none;color:var(--tinta)}
+.marca img{display:block;height:34px;width:auto}
+@media(max-width:520px){.marca img{height:28px}}
+
+.btn{
+  display:inline-block;background:#fff;color:var(--tinta);text-decoration:none;
+  padding:13px var(--e3);border-radius:999px;font-weight:800;font-size:15px;
+  border:2px solid #fff;transition:transform .12s ease;text-align:center;
+  font-family:Manrope,system-ui,sans-serif
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-lima{background:var(--calido);border-color:var(--calido);color:#fff}
+.btn-borde{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-borde-t{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.btn-chico{padding:9px var(--e2);font-size:14px}
+.barra-der{display:flex;gap:var(--e2);align-items:center}
+.lnk{color:var(--tinta);font-weight:700;font-size:14.5px;text-decoration:none}
+.lnk:hover,.lnk[aria-current="page"]{color:var(--calido-osc)}
+.acciones{display:flex;flex-wrap:wrap;gap:var(--e2);margin-top:var(--e3);align-items:center}
+
+section{padding-block:var(--e5)}
+.clara{background:var(--papel-2)}
+.oscura{background:linear-gradient(180deg,var(--tinta) 0%,var(--tinta-2) 100%);color:#fff}
+.oscura .eyebrow{color:var(--lima)}
+.oscura .lead{color:var(--gris-claro)}
+
+.hero{background:linear-gradient(180deg,var(--tinta) 0%,var(--tinta-2) 78%,#1c4471 100%);color:#fff;padding-block:calc(var(--e5) + var(--e3))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--e4);align-items:center}
+.hero-txt{text-align:left}
+.hero-txt p{text-align:left}
+.hero .lead{color:var(--gris-claro)}
+.hero em{font-style:normal;color:var(--lima)}
+.hero-nota{font-size:14.5px;color:var(--gris-claro);margin-top:var(--e2)}
+.hero .acciones.apilado .btn{min-width:230px}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-txt{text-align:center}
+  .hero-txt p{text-align:center}
+  .hero-txt .acciones{justify-content:center}
+}
+@media(max-width:560px){
+  .acciones.apilado{flex-direction:column;align-items:stretch;max-width:340px;margin-inline:auto}
+  .acciones.apilado .btn{width:100%;min-width:0}
+}
+
+.grid{display:grid;gap:var(--e2)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+.tarj{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:left}
+.tarj p{color:var(--gris);font-size:15.5px}
+.tarj p b{color:var(--tinta)}
+.tarj > b{display:block;font-size:16.5px;line-height:1.35;margin-bottom:6px}
+
+.item{display:flex;gap:var(--gap-medallon);align-items:flex-start;text-align:left}
+.medallon{
+  flex:0 0 var(--medallon);width:var(--medallon);height:var(--medallon);border-radius:50%;
+  display:grid;place-items:center;background:var(--lima);color:var(--lima-txt);font-weight:800;font-size:15px
+}
+.item b{display:block;font-size:16px;line-height:1.35}
+.item p{font-size:15px;color:var(--gris);margin:2px 0 0;text-align:justify}
+
+.linea-t{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--e2);margin-top:var(--e3);position:relative}
+@media(max-width:640px){.linea-t{grid-template-columns:1fr}}
+.hito{background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:var(--caja-b);text-align:center}
+.hito .cuando{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--lima-osc);margin-bottom:10px}
+.hito .punto{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;
+  background:var(--papel-2);font-size:24px}
+.hito b{display:block;font-size:16.5px}
+.hito small{color:var(--gris);font-size:13px}
+
+.informe{
+  background:#fff;color:var(--tinta);border:1px solid var(--linea);border-radius:var(--radio);
+  padding:var(--caja);box-shadow:0 18px 40px rgba(10,28,48,.28);text-align:left
+}
+.informe-cab{display:flex;justify-content:space-between;align-items:baseline;gap:var(--e2);
+  padding-bottom:12px;border-bottom:1px solid var(--linea);margin-bottom:var(--e2)}
+.informe-cab span{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+.informe-cab b{font-size:14px;color:var(--tinta)}
+.semaforo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:var(--e2)}
+.sema{background:var(--papel-2);border-top:4px solid var(--linea);border-radius:10px;padding:10px 8px;text-align:center}
+.sema.rojo{border-top-color:var(--rojo)}
+.sema.naranja{border-top-color:var(--calido)}
+.sema.amarillo{border-top-color:var(--lima)}
+.sema b{display:block;font-family:'Poppins',Manrope,sans-serif;font-size:24px;line-height:1;color:var(--tinta)}
+.sema span{display:block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--gris);margin-top:4px}
+.hallazgos{list-style:none;padding:0;margin:0 0 var(--e2);display:grid;gap:8px}
+.hallazgos li{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;line-height:1.35}
+.hallazgos b{display:block;color:var(--tinta);font-size:13.5px}
+.hallazgos small{display:block;color:var(--gris);font-size:12.5px;margin-top:1px}
+.dot{flex:0 0 10px;width:10px;height:10px;border-radius:50%;margin-top:4px;background:var(--linea)}
+.dot.rojo{background:var(--rojo)}
+.dot.naranja{background:var(--calido)}
+.dot.amarillo{background:var(--lima)}
+.ojo{background:var(--rojo-suave);border-radius:10px;padding:11px 13px;font-size:13.5px;color:var(--tinta);text-align:left}
+.ojo b{color:var(--rojo)}
+
+.paquete .paq-ico{display:block;font-size:32px;line-height:1;margin-bottom:10px}
+.paq-rot{display:block;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lima-osc);margin-bottom:5px}
+.paquete h3{font-size:18px;margin-bottom:var(--e2)}
+.lista-check{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.lista-check li{font-size:14.5px;padding-left:22px;position:relative;color:var(--gris)}
+.lista-check li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
+.nota-medida{text-align:center;color:var(--gris);font-size:14.5px;margin-top:var(--e3)}
+
+.pasos4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.pasos4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pasos4{grid-template-columns:1fr}}
+
+.confianza .tarj{min-height:100%}
+
+.wa-flota{position:fixed;right:18px;bottom:18px;z-index:80;
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--calido);color:#fff;text-decoration:none;font-weight:800;font-size:15px;
+  padding:14px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(10,28,48,.32);
+  transition:transform .12s ease}
+.wa-flota:hover{transform:translateY(-2px)}
+.wa-flota i{font-style:normal;font-size:19px;line-height:1}
+@media(max-width:560px){
+  .wa-flota{right:14px;bottom:14px;padding:14px;font-size:0;gap:0}
+  .wa-flota i{font-size:23px}
+}
+
+footer{background:var(--tinta);color:var(--gris-claro);padding-block:var(--e4);font-size:14px}
+.pie{display:flex;flex-direction:column;align-items:center;gap:var(--e1);text-align:center}
+.pie p{margin:0;text-align:center}
+footer a{color:#e2ecf5}
+footer b{color:#fff}
+
+@media(max-width:560px){
+  .barra-der{gap:10px}
+  .barra-der .lnk{display:none}
+  .barra-der .lnk-seg{display:inline;font-size:13px}
+  h1{font-size:26px;line-height:1.2}
+  h2{font-size:23px;line-height:1.2}
+  .lead{font-size:16px}
+  section{padding-block:var(--e4)}
+  .hero{padding-block:var(--e4)}
+  .intro{margin-bottom:var(--e3)}
+  .hero-nota{font-size:13.5px}
+  .acciones{gap:var(--e1)}
+  .btn{padding:12px var(--e2);font-size:14.5px}
+  .semaforo{gap:6px}
+  .sema b{font-size:21px}
+  .sema span{font-size:9.5px}
+}
+</style>
+</head>
+<body data-wa-default="Hola! Vi la página de seguridad de respald.ar y quiero coordinar un chequeo para mi negocio.">
+
+<header>
+  <div class="wrap barra">
+    <a class="marca" href="index.html" aria-label="respald.ar, soluciones informáticas">
+      <img src="marca/logo-horizontal-transparent.png"
+           srcset="marca/logo-horizontal-300w.png 300w, marca/logo-horizontal-600w.png 600w"
+           sizes="200px" width="600" height="117" alt="respald.ar">
+    </a>
+    <span class="barra-der">
+      <a class="lnk" href="index.html#demos">Demos en vivo</a>
+      <a class="lnk lnk-seg" href="seguridad.html" aria-current="page">Seguridad</a>
+      <a class="btn btn-lima btn-chico" href="#contacto">Hablemos</a>
+    </span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <p class="eyebrow" style="color:var(--lima)">SEGURIDAD · SAN JUAN</p>
+        <h1>Lo probamos antes que ellos.</h1>
+        <p class="lead">
+          Con tu permiso firmado, intentamos entrar a tu negocio como lo haría
+          un delincuente, y te mostramos qué arreglar.
+        </p>
+        <div class="acciones apilado">
+          <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
+          <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
+        </div>
+        <p class="hero-nota">Se arma a medida · sin paquetes cerrados</p>
+      </div>
+
+      <aside class="informe" id="muestra" aria-label="Informe de seguridad de ejemplo">
+        <div class="informe-cab">
+          <span>Informe de ejemplo</span>
+          <b>9 hallazgos</b>
+        </div>
+        <div class="semaforo">
+          <div class="sema rojo"><b>2</b><span>Rojos</span></div>
+          <div class="sema naranja"><b>3</b><span>Naranjas</span></div>
+          <div class="sema amarillo"><b>4</b><span>Amarillos</span></div>
+        </div>
+        <ul class="hallazgos">
+          <li><i class="dot rojo"></i><span><b>Pedidos de otros clientes</b><small>Se pueden ver desde una cuenta común.</small></span></li>
+          <li><i class="dot naranja"></i><span><b>Mail falsificable</b><small>Falta SPF, DKIM y DMARC.</small></span></li>
+          <li><i class="dot amarillo"></i><span><b>Clave repetida</b><small>Aparece en una filtración conocida.</small></span></li>
+        </ul>
+        <p class="ojo"><b>Ojo:</b> se pueden ver pedidos de otros clientes.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Qué revisamos</p>
+      <h2>Tres chequeos, una misma idea: entrar antes que ellos.</h2>
+      <p class="lead">Elegimos el nivel según lo que uses todos los días. Se arma a medida.</p>
+    </div>
+    <div class="grid g3">
+      <article class="tarj paquete">
+        <span class="paq-ico">⚡</span>
+        <span class="paq-rot">Chequeo Express</span>
+        <h3>Lo primero que ve un atacante.</h3>
+        <ul class="lista-check">
+          <li>Web y dominio</li>
+          <li>Mails falsificables</li>
+          <li>Claves filtradas</li>
+          <li>WhatsApp y redes con doble verificación</li>
+        </ul>
+      </article>
+      <article class="tarj paquete">
+        <span class="paq-ico">🔎</span>
+        <span class="paq-rot">Chequeo Completo</span>
+        <h3>Todo el local, no solo la puerta.</h3>
+        <ul class="lista-check">
+          <li>Todo lo del Express</li>
+          <li>Prueba de intrusión a tu web o sistema</li>
+          <li>Accesos de empleados</li>
+          <li>Respaldos</li>
+          <li>Equipos y wifi</li>
+        </ul>
+      </article>
+      <article class="tarj paquete">
+        <span class="paq-ico">📅</span>
+        <span class="paq-rot">Guardia mensual</span>
+        <h3>La seguridad no se hace una vez.</h3>
+        <ul class="lista-check">
+          <li>Re-chequeo cada mes</li>
+          <li>Aviso de filtraciones</li>
+          <li>Arreglos chicos</li>
+        </ul>
+      </article>
+    </div>
+    <p class="nota-medida">Se arma a medida, según el tamaño y lo que uses todos los días.</p>
+  </div>
+</section>
+
+<section class="clara">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2>Cuatro pasos, sin sorpresas.</h2>
+    </div>
+    <div class="linea-t pasos4">
+      <div class="hito"><span class="punto">✍️</span><b>Firmamos</b><small>Permiso escrito, alcance claro y confidencialidad.</small></div>
+      <div class="hito"><span class="punto">🔎</span><b>Probamos</b><small>Intentamos entrar como lo haría un delincuente.</small></div>
+      <div class="hito"><span class="punto">📋</span><b>Te mostramos</b><small>Informe con prioridades y qué arreglar primero.</small></div>
+      <div class="hito"><span class="punto">🔧</span><b>Arreglamos</b><small>Lo resolvemos o te acompañamos con tu técnico.</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Por qué confiar</p>
+      <h2>Tu permiso, tus reglas.</h2>
+    </div>
+    <div class="grid g2 confianza">
+      <div class="tarj"><b>Permiso firmado siempre</b><p>No tocamos nada sin tu autorización escrita y el alcance acordado.</p></div>
+      <div class="tarj"><b>Confidencialidad</b><p>Lo que vemos queda entre nosotros. No contamos datos de tu negocio.</p></div>
+      <div class="tarj"><b>No rompemos nada</b><p>Probamos con cuidado, avisamos antes y dejamos todo como estaba.</p></div>
+      <div class="tarj"><b>Marco legal</b><p>Nos regimos por el art. 153 bis del Código Penal y la Ley 25.326.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="oscura" id="contacto">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Empezá por saber</p>
+      <h2>Pedí tu chequeo.</h2>
+      <p class="lead">Contanos qué usás y coordinamos. Se arma a medida.</p>
+      <div class="acciones apilado">
+        <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
+        <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a class="wa-flota" data-wa="Hola! Vi la página de seguridad de respald.ar y quiero coordinar un chequeo para mi negocio." href="#"><i>💬</i>Escribime</a>
+
+<footer>
+  <div class="wrap pie">
+    <p><b>respald.ar</b> · Soluciones informáticas</p>
+    <p>Por Víctor "Pelá" Martínez · <a href="https://aval.ar" target="_blank" rel="noopener">Creadores de Aval.ar</a></p>
+  </div>
+</footer>
+
+<script src="campana.js"></script>
+
+</body>
+</html>
