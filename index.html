@@ -197,6 +197,22 @@ section{padding-block:var(--e5)}
 
 .confianza .tarj{min-height:100%}
 
+.faq{display:grid;gap:12px;max-width:820px;margin:0 auto}
+.faq details{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:0 18px;text-align:left}
+.faq summary{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  padding:16px 0;cursor:pointer;list-style:none;font-weight:800;color:var(--tinta)
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--calido-osc);font-size:22px;line-height:1;font-weight:800}
+.faq details[open] summary::after{content:"-"}
+.faq summary:focus-visible{outline:2px solid var(--calido-osc);outline-offset:2px;border-radius:8px}
+.faq details p{padding:0 0 16px;margin:0;color:var(--gris);font-size:15.5px;text-align:left}
+@media(max-width:560px){
+  .faq details{padding:0 14px}
+  .faq summary{font-size:15px;padding:14px 0}
+}
+
 .wa-flota{position:fixed;right:18px;bottom:18px;z-index:80;
   display:inline-flex;align-items:center;gap:10px;
   background:var(--calido);color:#fff;text-decoration:none;font-weight:800;font-size:15px;
@@ -244,7 +260,8 @@ footer b{color:#fff}
            sizes="200px" width="600" height="117" alt="respald.ar">
     </a>
     <span class="barra-der">
-      <a class="lnk" href="#muestra">Informe de muestra</a>
+      <a class="lnk" href="#entregable">Qué te llevás</a>
+      <a class="lnk" href="#preguntas">Preguntas</a>
       <a class="btn btn-lima btn-chico" href="#contacto">Hablemos</a>
     </span>
   </div>
@@ -264,7 +281,7 @@ footer b{color:#fff}
           <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
           <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
         </div>
-        <p class="hero-nota">Se arma a medida · sin paquetes cerrados</p>
+        <p class="hero-nota">Se arma a medida · método PTES + OWASP WSTG</p>
       </div>
 
       <aside class="informe" id="muestra" aria-label="Informe de seguridad de ejemplo">
@@ -338,18 +355,51 @@ footer b{color:#fff}
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Cómo trabajamos</p>
-      <h2>Cuatro pasos, sin sorpresas.</h2>
+      <h2>Cuatro pasos, con tiempos claros.</h2>
     </div>
     <div class="linea-t pasos4">
-      <div class="hito"><span class="punto">✍️</span><b>Firmamos</b><small>Permiso escrito, alcance claro y confidencialidad.</small></div>
-      <div class="hito"><span class="punto">🔎</span><b>Probamos</b><small>Intentamos entrar como lo haría un delincuente.</small></div>
-      <div class="hito"><span class="punto">📋</span><b>Te mostramos</b><small>Informe con prioridades y qué arreglar primero.</small></div>
-      <div class="hito"><span class="punto">🔧</span><b>Arreglamos</b><small>Lo resolvemos o te acompañamos con tu técnico.</small></div>
+      <div class="hito"><span class="cuando">Día 1</span><span class="punto">✍️</span><b>Firmamos</b><small>Permiso escrito, alcance, fechas y confidencialidad.</small></div>
+      <div class="hito"><span class="cuando">Según alcance</span><span class="punto">🔎</span><b>Probamos</b><small>Mirada externa y prueba manual, sin dañar nada.</small></div>
+      <div class="hito"><span class="cuando">48 a 72 h</span><span class="punto">📋</span><b>Te mostramos</b><small>Informe con prioridades, evidencia y qué arreglar.</small></div>
+      <div class="hito"><span class="cuando">A coordinar</span><span class="punto">🔧</span><b>Arreglamos</b><small>Te acompañamos con tu técnico y volvemos a probar.</small></div>
+    </div>
+    <p class="nota-medida">Método PTES + OWASP WSTG. Sin autorización firmada no se toca nada; si algo se sale del alcance, se frena.</p>
+  </div>
+</section>
+
+<section id="entregable">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Qué te llevás</p>
+      <h2>Un informe para decidir y arreglar.</h2>
+      <p class="lead">No es una lista de alertas: es lo que vimos, por qué importa y qué hacer primero.</p>
+    </div>
+    <div class="grid g2">
+      <article class="tarj">
+        <span class="paq-rot">Para el dueño</span>
+        <b>Hoja clara, sin tecnicismos</b>
+        <p>Qué está expuesto, qué le pasa al negocio si entra alguien y cuál es la prioridad.</p>
+      </article>
+      <article class="tarj">
+        <span class="paq-rot">Semáforo</span>
+        <b>Rojo, naranja, amarillo y verde</b>
+        <p>Cada hallazgo con su nivel: crítico para ahora, alto para la semana, medio para el mes, bajo para después.</p>
+      </article>
+      <article class="tarj">
+        <span class="paq-rot">Anexo técnico</span>
+        <b>Evidencia y cómo arreglarlo</b>
+        <p>Qué vimos, cómo se reproduce, captura y recomendación concreta para quien vaya a poner las manos.</p>
+      </article>
+      <article class="tarj">
+        <span class="paq-rot">Después</span>
+        <b>Re-chequeo y seguimiento</b>
+        <p>Verificamos que lo arreglado quede cerrado. Si contratás Guardia mensual, lo revisamos cada mes.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section>
+<section class="clara">
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Por qué confiar</p>
@@ -358,8 +408,43 @@ footer b{color:#fff}
     <div class="grid g2 confianza">
       <div class="tarj"><b>Permiso firmado siempre</b><p>No tocamos nada sin tu autorización escrita y el alcance acordado.</p></div>
       <div class="tarj"><b>Confidencialidad</b><p>Lo que vemos queda entre nosotros. No contamos datos de tu negocio.</p></div>
-      <div class="tarj"><b>No rompemos nada</b><p>Probamos con cuidado, avisamos antes y dejamos todo como estaba.</p></div>
+      <div class="tarj"><b>No dañamos nada</b><p>Nada destructivo. Probamos con cuidado, avisamos antes y dejamos todo como estaba.</p></div>
       <div class="tarj"><b>Marco legal</b><p>Nos regimos por el art. 153 bis del Código Penal y la Ley 25.326.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>Lo que suelen preguntar antes de empezar.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Qué necesito para empezar?</summary>
+        <p>Tu autorización firmada. Ahí definimos el alcance, las fechas y un contacto de emergencia. Si hay un proveedor de hosting o sistema de por medio, pedimos también su permiso.</p>
+      </details>
+      <details>
+        <summary>¿Pueden romper algo o dejar el sistema caído?</summary>
+        <p>No hacemos ataques destructivos como denegación de servicio. Probamos en la ventana acordada, avisamos si algo se complica y dejamos registro de todo.</p>
+      </details>
+      <details>
+        <summary>¿Cuál es la diferencia entre Express y Completo?</summary>
+        <p>El Express mira lo que ve un atacante desde afuera: web, dominio, mails, claves filtradas y doble verificación. El Completo suma prueba manual a tu web o sistema, accesos de empleados, respaldos, equipos y wifi.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto tarda?</summary>
+        <p>En el Express, la revisión externa suele ser cuestión de días. En el Completo, el plazo depende de las pruebas y se fija en la propuesta. Antes de arrancar tenés el tiempo por escrito.</p>
+      </details>
+      <details>
+        <summary>¿Hace falta saber de tecnología para entender el informe?</summary>
+        <p>No. Cada informe trae una hoja para el dueño en castellano y un anexo técnico con evidencia y pasos de arreglo para quien vaya a resolverlo.</p>
+      </details>
+      <details>
+        <summary>¿Qué hacen con mis datos?</summary>
+        <p>Quedan bajo confidencialidad y se usan solo para el chequeo. Al terminar los destruimos o los guardamos únicamente si lo autorizás por escrito.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -369,7 +454,7 @@ footer b{color:#fff}
     <div class="intro">
       <p class="eyebrow">Empezá por saber</p>
       <h2>Pedí tu chequeo.</h2>
-      <p class="lead">Contanos qué usás y coordinamos. Se arma a medida.</p>
+      <p class="lead">Contanos qué usás y coordinamos una primera charla. Se arma a medida.</p>
       <div class="acciones apilado">
         <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
         <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
@@ -382,7 +467,7 @@ footer b{color:#fff}
 
 <footer>
   <div class="wrap pie">
-    <p><b>respald.ar</b> · Soluciones informáticas</p>
+    <p><b>respald.ar</b> · Seguridad informática</p>
     <p>Por Víctor "Pelá" Martínez · <a href="https://aval.ar" target="_blank" rel="noopener">Creadores de Aval.ar</a></p>
   </div>
 </footer>
