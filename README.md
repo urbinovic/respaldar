@@ -3,7 +3,7 @@
 Sitio de **Respaldar**, la empresa de soluciones informáticas de Víctor "Pelá"
 Martínez (San Juan). Marca separada de Aval.ar: acá se vende **desarrollo a
 medida y los paquetes ya hechos**; Aval.ar es el producto propio y aparece
-como caso y como la pata gratis de reputación.
+como caso y como la pata de reputación.
 
 > La familia: **aval.ar respalda a las personas · respald.ar respalda a los negocios.**
 
@@ -32,7 +32,7 @@ No es la misma página más corta. Es otra página, para otro visitante:
 | Qué trae | Todo lo que hacemos, y elige su rubro | UNA promesa, la del anuncio |
 | Menú | Sí | **No.** La única salida es el WhatsApp |
 | Largo | 12 a 15 pantallas | **6.** Medido, no opinado |
-| Precio | En la primera pantalla | En la primera pantalla |
+| Presupuesto | En la primera pantalla | En la primera pantalla |
 
 Las cinco landings comparten esqueleto: hero con el dolor del rubro en su
 idioma, la prueba real antes de la pantalla 2, cuatro momentos del día, la
@@ -46,8 +46,8 @@ link de WhatsApp y estaba en la pantalla 15,4 de 15,6.**
    porque el panel de una empresa es privado, y por eso ahí la pantalla va
    dibujada y **rotulada como ejemplo**. No se pone una captura falsa
    debajo de un título que dice "esto no es una maqueta".
-2. **Un solo precio en todo el sitio.** Si cambia la promo, cambia en las
-   cinco landings y en la home. Desde el 12/10/2026 es UNO: $100.000 por mes con Avi adentro y el primer mes gratis (la clave `_sistema_bot` de `planes_modulos`). Buscar `$40.000` y `$60.000` antes de publicar.
+2. **Un solo presupuesto en todo el sitio.** Si cambia la promo, cambia en las
+   cinco landings y en la home. Desde el 12/10/2026 es a medida, con Avi adentro (la clave `_sistema_bot` de `planes_modulos`). No publicar importes ni promociones.
 3. **El mensaje de WhatsApp lleva la campaña adentro**, entre paréntesis
    al final. Es la atribución que no depende de Meta: llega el mensaje y
    ya sabés de qué anuncio salió.
