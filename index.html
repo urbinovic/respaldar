@@ -189,6 +189,7 @@ section{padding-block:var(--e5)}
 .lista-check{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 .lista-check li{font-size:14.5px;padding-left:22px;position:relative;color:var(--gris)}
 .lista-check li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
+.lista-check.compacta{line-height:1.35;gap:4px}
 .paquete .guia-bot{font-size:12.5px;line-height:1.4;margin:10px 0 0;color:var(--gris);text-align:left}
 .nota-medida{text-align:center;color:var(--gris);font-size:14.5px;margin-top:var(--e3)}
 
@@ -341,11 +342,12 @@ footer b{color:#fff}
         <span class="paq-ico">📅</span>
         <span class="paq-rot">Guardia mensual</span>
         <h3>El paso siguiente del Chequeo Express.</h3>
-        <ul class="lista-check">
+        <ul class="lista-check compacta">
           <li>Filtraciones: aviso si aparece una clave o un mail de la empresa.</li>
           <li>Web y dominio: certificado al día, sin fallas conocidas y mails que no se pueden falsificar.</li>
           <li>Respaldos: que la copia se hizo y se puede recuperar.</li>
           <li>Reporte: semáforo por WhatsApp una vez al mes y aviso enseguida si algo está en rojo.</li>
+          <li>Vigilancia: aviso por WhatsApp si hay intentos de entrada, accesos raros o cambios en tu web o dominio.</li>
         </ul>
       </article>
       <article class="tarj paquete">
