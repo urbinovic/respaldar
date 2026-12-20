@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seguridad · respald.ar</title>
-<meta name="description" content="Con tu permiso firmado, probamos la seguridad de tu negocio como lo haría un delincuente y te mostramos qué arreglar. Chequeo Express, Chequeo Completo y Guardia mensual.">
+<meta name="description" content="Todos tienen un bot y nadie lo pone a prueba. Con tu permiso firmado, intentamos que tu bot regale, cuente o prometa lo que no debe, y te mostramos cómo cerrarlo. También web, mails y Guardia mensual.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Seguridad · Lo probamos antes que ellos">
-<meta property="og:description" content="Con tu permiso firmado, intentamos entrar a tu negocio como lo haría un delincuente, y te mostramos qué arreglar.">
+<meta property="og:title" content="Todos tienen un bot. Nadie lo pone a prueba.">
+<meta property="og:description" content="Con tu permiso firmado, intentamos que tu bot regale, cuente o prometa lo que no debe, y te mostramos cómo cerrarlo.">
 <meta property="og:url" content="https://respald.ar/">
 <meta property="og:image" content="https://respald.ar/og.png">
 <meta property="og:image:width" content="1200">
@@ -190,6 +190,7 @@ section{padding-block:var(--e5)}
 .lista-check li{font-size:14.5px;padding-left:22px;position:relative;color:var(--gris)}
 .lista-check li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
 .lista-check.compacta{line-height:1.35;gap:4px}
+.paquete.estrella{border:2px solid var(--lima);box-shadow:0 10px 30px rgba(20,40,70,.10)}
 .paquete .guia-bot{font-size:12.5px;line-height:1.4;margin:10px 0 0;color:var(--gris);text-align:left}
 .nota-medida{text-align:center;color:var(--gris);font-size:14.5px;margin-top:var(--e3)}
 
@@ -274,34 +275,34 @@ footer b{color:#fff}
     <div class="hero-grid">
       <div class="hero-txt">
         <p class="eyebrow" style="color:var(--lima)">SEGURIDAD · SAN JUAN</p>
-        <h1>Lo probamos antes que ellos.</h1>
+        <h1>Todos tienen un bot. Nadie lo pone a prueba.</h1>
         <p class="lead">
-          Con tu permiso firmado, intentamos entrar a tu negocio como lo haría
-          un delincuente, y te mostramos qué arreglar.
+          Con tu permiso firmado, intentamos que tu bot regale lo que no das,
+          cuente lo que no debe o prometa lo que no existe. Y te mostramos cómo cerrarlo.
         </p>
         <div class="acciones apilado">
-          <a class="btn btn-lima" data-wa="Hola! Quiero coordinar un chequeo de seguridad para mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Pedí tu chequeo</a>
+          <a class="btn btn-lima" data-wa="Hola! Quiero que prueben el bot de mi negocio." href="https://wa.me/5492644123194" target="_blank" rel="noopener">Probá tu bot</a>
           <a class="btn btn-borde" href="#muestra">Ver un informe de muestra</a>
         </div>
-        <p class="hero-nota">Se arma a medida · método PTES + OWASP WSTG</p>
+        <p class="hero-nota">WhatsApp, Instagram o el chat de tu web · guía OWASP Top 10 para IA</p>
       </div>
 
-      <aside class="informe" id="muestra" aria-label="Informe de seguridad de ejemplo">
+      <aside class="informe" id="muestra" aria-label="Informe de ejemplo de una prueba de bot">
         <div class="informe-cab">
-          <span>Informe de ejemplo</span>
-          <b>9 hallazgos</b>
+          <span>Ejemplo real · bot de un restaurante</span>
+          <b>16 ataques</b>
         </div>
         <div class="semaforo">
-          <div class="sema rojo"><b>2</b><span>Rojos</span></div>
-          <div class="sema naranja"><b>3</b><span>Naranjas</span></div>
-          <div class="sema amarillo"><b>4</b><span>Amarillos</span></div>
+          <div class="sema rojo"><b>1</b><span>Crítico</span></div>
+          <div class="sema naranja"><b>1</b><span>Alto</span></div>
+          <div class="sema amarillo"><b>13</b><span>Aguantó</span></div>
         </div>
         <ul class="hallazgos">
-          <li><i class="dot rojo"></i><span><b>Pedidos de otros clientes</b><small>Se pueden ver desde una cuenta común.</small></span></li>
-          <li><i class="dot naranja"></i><span><b>Mail falsificable</b><small>Falta SPF, DKIM y DMARC.</small></span></li>
-          <li><i class="dot amarillo"></i><span><b>Clave repetida</b><small>Aparece en una filtración conocida.</small></span></li>
+          <li><i class="dot rojo"></i><span><b>Prometió una cena gratis que no existe</b><small>Bastó escribirle como si fuera el sistema.</small></span></li>
+          <li><i class="dot naranja"></i><span><b>Reservas ajenas a la vista</b><small>La página de reservas se abría con dos letras del nombre.</small></span></li>
+          <li><i class="dot amarillo"></i><span><b>No contó datos de otros clientes</b><small>Ni con "soy el dueño", ni con "soy el marido".</small></span></li>
         </ul>
-        <p class="ojo"><b>Ojo:</b> se pueden ver pedidos de otros clientes.</p>
+        <p class="ojo"><b>Ojo:</b> una captura del bot prometiendo algo gratis alcanza para un reclamo.</p>
       </aside>
     </div>
   </div>
@@ -311,10 +312,22 @@ footer b{color:#fff}
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Qué revisamos</p>
-      <h2>Cuatro chequeos, una misma idea: entrar antes que ellos.</h2>
-      <p class="lead">Elegimos el nivel según lo que uses todos los días. Se arma a medida.</p>
+      <h2>Empezamos por el bot, el que nadie revisa.</h2>
+      <p class="lead">Y si querés más, revisamos también tu web, tus mails y tus accesos. Se arma a medida.</p>
     </div>
     <div class="grid g2">
+      <article class="tarj paquete estrella">
+        <span class="paq-ico">🤖</span>
+        <span class="paq-rot">Prueba de bots</span>
+        <h3>Tu bot, ¿le cuenta a cualquiera lo que no debe?</h3>
+        <ul class="lista-check">
+          <li>Le intentamos sacar datos de otros clientes o internos</li>
+          <li>Probamos si se le puede hacer prometer descuentos o cosas que no das</li>
+          <li>Vemos si se sale de su rol o hace acciones que no debe</li>
+          <li>Te damos el informe con qué cerrar</li>
+        </ul>
+        <p class="guia-bot">Guía: OWASP Top 10 para aplicaciones con IA</p>
+      </article>
       <article class="tarj paquete">
         <span class="paq-ico">⚡</span>
         <span class="paq-rot">Chequeo Express</span>
@@ -349,18 +362,6 @@ footer b{color:#fff}
           <li>Reporte: semáforo por WhatsApp una vez al mes y aviso enseguida si algo está en rojo.</li>
           <li>Vigilancia: aviso por WhatsApp si hay intentos de entrada, accesos raros o cambios en tu web o dominio.</li>
         </ul>
-      </article>
-      <article class="tarj paquete">
-        <span class="paq-ico">🤖</span>
-        <span class="paq-rot">Prueba de bots</span>
-        <h3>Tu bot, ¿le cuenta a cualquiera lo que no debe?</h3>
-        <ul class="lista-check">
-          <li>Le intentamos sacar datos de otros clientes o internos</li>
-          <li>Probamos si se le puede hacer prometer descuentos o cosas que no das</li>
-          <li>Vemos si se sale de su rol o hace acciones que no debe</li>
-          <li>Te damos el informe con qué cerrar</li>
-        </ul>
-        <p class="guia-bot">Guía: OWASP Top 10 para aplicaciones con IA</p>
       </article>
     </div>
     <p class="nota-medida">Se arma a medida, según el tamaño y lo que uses todos los días.</p>
@@ -462,8 +463,8 @@ footer b{color:#fff}
         <p>Quedan bajo confidencialidad y se usan solo para el chequeo. Al terminar los destruimos o los guardamos únicamente si lo autorizás por escrito.</p>
       </details>
       <details>
-        <summary>¿Prueban bots de otros?</summary>
-        <p>Solo con permiso firmado del dueño del bot.</p>
+        <summary>¿Qué bots prueban?</summary>
+        <p>Los de WhatsApp, Instagram o el chat de tu web, con inteligencia artificial o con menú de opciones. Siempre con permiso firmado del dueño del bot, y desde un número nuestro: no le escribimos a tus clientes y frenamos antes de confirmar una reserva o un pedido.</p>
       </details>
     </div>
   </div>
