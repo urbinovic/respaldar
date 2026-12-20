@@ -189,6 +189,7 @@ section{padding-block:var(--e5)}
 .lista-check{list-style:none;padding:0;margin:0;display:grid;gap:7px}
 .lista-check li{font-size:14.5px;padding-left:22px;position:relative;color:var(--gris)}
 .lista-check li::before{content:"✓";position:absolute;left:0;color:var(--lima-osc);font-weight:800}
+.paquete .guia-bot{font-size:12.5px;line-height:1.4;margin:10px 0 0;color:var(--gris);text-align:left}
 .nota-medida{text-align:center;color:var(--gris);font-size:14.5px;margin-top:var(--e3)}
 
 .pasos4{grid-template-columns:repeat(4,1fr)}
@@ -309,10 +310,10 @@ footer b{color:#fff}
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Qué revisamos</p>
-      <h2>Tres chequeos, una misma idea: entrar antes que ellos.</h2>
+      <h2>Cuatro chequeos, una misma idea: entrar antes que ellos.</h2>
       <p class="lead">Elegimos el nivel según lo que uses todos los días. Se arma a medida.</p>
     </div>
-    <div class="grid g3">
+    <div class="grid g2">
       <article class="tarj paquete">
         <span class="paq-ico">⚡</span>
         <span class="paq-rot">Chequeo Express</span>
@@ -347,6 +348,18 @@ footer b{color:#fff}
           <li>Reporte: semáforo por WhatsApp una vez al mes y aviso enseguida si algo está en rojo.</li>
         </ul>
       </article>
+      <article class="tarj paquete">
+        <span class="paq-ico">🤖</span>
+        <span class="paq-rot">Prueba de bots</span>
+        <h3>Tu bot, ¿le cuenta a cualquiera lo que no debe?</h3>
+        <ul class="lista-check">
+          <li>Le intentamos sacar datos de otros clientes o internos</li>
+          <li>Probamos si se le puede hacer prometer descuentos o cosas que no das</li>
+          <li>Vemos si se sale de su rol o hace acciones que no debe</li>
+          <li>Te damos el informe con qué cerrar</li>
+        </ul>
+        <p class="guia-bot">Guía: OWASP Top 10 para aplicaciones con IA</p>
+      </article>
     </div>
     <p class="nota-medida">Se arma a medida, según el tamaño y lo que uses todos los días.</p>
   </div>
@@ -360,11 +373,11 @@ footer b{color:#fff}
     </div>
     <div class="linea-t pasos4">
       <div class="hito"><span class="cuando">Día 1</span><span class="punto">✍️</span><b>Firmamos</b><small>Permiso escrito, alcance, fechas y confidencialidad.</small></div>
-      <div class="hito"><span class="cuando">Según alcance</span><span class="punto">🔎</span><b>Probamos</b><small>Mirada externa y prueba manual, sin dañar nada.</small></div>
+      <div class="hito"><span class="cuando">Según alcance</span><span class="punto">🔎</span><b>Probamos</b><small>Mirada externa y análisis automatizado, sin dañar nada.</small></div>
       <div class="hito"><span class="cuando">Al terminar</span><span class="punto">📋</span><b>Te mostramos</b><small>Informe con prioridades, evidencia y qué arreglar.</small></div>
       <div class="hito"><span class="cuando">A coordinar</span><span class="punto">🔧</span><b>Arreglamos</b><small>Te acompañamos con tu técnico y volvemos a probar.</small></div>
     </div>
-    <p class="nota-medida">Método PTES + OWASP WSTG. Sin autorización firmada no se toca nada; si algo se sale del alcance, se frena.</p>
+    <p class="nota-medida">Método PTES + OWASP WSTG. El análisis es automatizado con herramientas estándar de la industria (OWASP ZAP, Nuclei, testssl), sin intervención manual; una persona revisa y confirma cada hallazgo. Sin autorización firmada no se toca nada; si algo se sale del alcance, se frena.</p>
   </div>
 </section>
 
@@ -445,6 +458,10 @@ footer b{color:#fff}
       <details>
         <summary>¿Qué hacen con mis datos?</summary>
         <p>Quedan bajo confidencialidad y se usan solo para el chequeo. Al terminar los destruimos o los guardamos únicamente si lo autorizás por escrito.</p>
+      </details>
+      <details>
+        <summary>¿Prueban bots de otros?</summary>
+        <p>Solo con permiso firmado del dueño del bot.</p>
       </details>
     </div>
   </div>
